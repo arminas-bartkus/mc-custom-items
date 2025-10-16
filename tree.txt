@@ -1,0 +1,1086 @@
+.
+├── bin
+│   ├── default
+│   ├── generated-sources
+│   │   └── annotations
+│   └── main
+│       ├── assets
+│       │   ├── customitems
+│       │   │   ├── blockstates
+│       │   │   │   └── mega_torch.json
+│       │   │   ├── items
+│       │   │   │   ├── bedrock_pickaxe.json
+│       │   │   │   ├── creeper_repellent.json
+│       │   │   │   ├── elarion_boots.json
+│       │   │   │   ├── elarion_chestplate.json
+│       │   │   │   ├── elarion_helmet.json
+│       │   │   │   ├── elarion_leggings.json
+│       │   │   │   ├── enchanted_clock.json
+│       │   │   │   ├── excavator.json
+│       │   │   │   ├── immovable_enchantment.json
+│       │   │   │   ├── infinite_lava_bucket.json
+│       │   │   │   ├── infinite_water_bucket.json
+│       │   │   │   ├── invisibility_cloak.json
+│       │   │   │   ├── keep_inventory_totem.json
+│       │   │   │   ├── levitation_boots.json
+│       │   │   │   ├── lightning_striker.json
+│       │   │   │   ├── long_reach_axe.json
+│       │   │   │   ├── magic_mirror.json
+│       │   │   │   ├── mega_torch.json
+│       │   │   │   ├── meskar_boots.json
+│       │   │   │   ├── meskar_chestplate.json
+│       │   │   │   ├── meskar_helmet.json
+│       │   │   │   ├── meskar_leggings.json
+│       │   │   │   ├── music_disc_of_love.json
+│       │   │   │   ├── night_vision_crown.json
+│       │   │   │   ├── nox_chestplate.json
+│       │   │   │   ├── nox_helmet.json
+│       │   │   │   ├── nox_leggings.json
+│       │   │   │   ├── pacifist_boots.json
+│       │   │   │   ├── pacifist_chestplate.json
+│       │   │   │   ├── pacifist_helmet.json
+│       │   │   │   ├── pacifist_leggings.json
+│       │   │   │   ├── player_leash.json
+│       │   │   │   ├── player_size_changer.json
+│       │   │   │   └── rain_curse_helmet.json
+│       │   │   ├── lang
+│       │   │   │   └── en_us.json
+│       │   │   ├── models
+│       │   │   │   ├── block
+│       │   │   │   │   └── mega_torch.json
+│       │   │   │   └── item
+│       │   │   │       ├── bedrock_pickaxe.json
+│       │   │   │       ├── creeper_repellent.json
+│       │   │   │       ├── elarion_boots.json
+│       │   │   │       ├── elarion_chestplate.json
+│       │   │   │       ├── elarion_helmet.json
+│       │   │   │       ├── elarion_leggings.json
+│       │   │   │       ├── enchanted_clock.json
+│       │   │   │       ├── excavator.json
+│       │   │   │       ├── immovable_enchantment.json
+│       │   │   │       ├── infinite_lava_bucket.json
+│       │   │   │       ├── infinite_water_bucket.json
+│       │   │   │       ├── invisibility_cloak.json
+│       │   │   │       ├── keep_inventory_totem.json
+│       │   │   │       ├── levitation_boots.json
+│       │   │   │       ├── lightning_striker.json
+│       │   │   │       ├── long_reach_axe.json
+│       │   │   │       ├── magic_mirror.json
+│       │   │   │       ├── mega_torch.json
+│       │   │   │       ├── meskar_boots.json
+│       │   │   │       ├── meskar_chestplate.json
+│       │   │   │       ├── meskar_helmet.json
+│       │   │   │       ├── meskar_leggings.json
+│       │   │   │       ├── music_disc_of_love.json
+│       │   │   │       ├── night_vision_crown.json
+│       │   │   │       ├── nox_chestplate.json
+│       │   │   │       ├── nox_helmet.json
+│       │   │   │       ├── nox_leggings.json
+│       │   │   │       ├── pacifist_boots.json
+│       │   │   │       ├── pacifist_chestplate.json
+│       │   │   │       ├── pacifist_helmet.json
+│       │   │   │       ├── pacifist_leggings.json
+│       │   │   │       ├── player_leash.json
+│       │   │   │       ├── player_size_changer.json
+│       │   │   │       └── rain_curse_helmet.json
+│       │   │   └── textures
+│       │   │       ├── item
+│       │   │       │   ├── bedrock_pickaxe.png
+│       │   │       │   ├── creeper_repellent.png
+│       │   │       │   ├── enchanted_clock.png
+│       │   │       │   ├── excavator.png
+│       │   │       │   ├── infinite_lava_bucket.png
+│       │   │       │   ├── infinite_water_bucket.png
+│       │   │       │   ├── lightning_striker.png
+│       │   │       │   ├── long_reach_axe.png
+│       │   │       │   ├── magic_mirror.png
+│       │   │       │   ├── mega_torch.png
+│       │   │       │   ├── meskar_boots.png
+│       │   │       │   ├── meskar_chestplate.png
+│       │   │       │   ├── meskar_helmet.png
+│       │   │       │   ├── meskar_leggings.png
+│       │   │       │   ├── player_leash.png
+│       │   │       │   └── player_size_changer.png
+│       │   │       └── models
+│       │   │           └── armor
+│       │   │               ├── meskar_layer_1.png
+│       │   │               └── meskar_layer_2.png
+│       │   └── modid
+│       │       └── icon.png
+│       ├── com
+│       │   └── arminas
+│       │       └── customitems
+│       │           ├── blocks
+│       │           │   └── MegaTorchBlock.class
+│       │           ├── CustomItemsMod.class
+│       │           ├── items
+│       │           │   ├── BedrockPickaxeItem.class
+│       │           │   ├── CreeperRepellentItem.class
+│       │           │   ├── ElarionArmorItem.class
+│       │           │   ├── EnchantedClockItem.class
+│       │           │   ├── ExcavatorItem.class
+│       │           │   ├── ImmovableEnchantmentItem.class
+│       │           │   ├── InfiniteBucketItem.class
+│       │           │   ├── InvisibilityCloakItem.class
+│       │           │   ├── KeepInventoryTotemItem.class
+│       │           │   ├── LevitationBootsItem.class
+│       │           │   ├── LightningStrikerItem.class
+│       │           │   ├── LongReachAxeItem.class
+│       │           │   ├── MagicMirrorItem.class
+│       │           │   ├── MeskarArmorItem.class
+│       │           │   ├── MusicDiscOfLoveItem.class
+│       │           │   ├── NightVisionCrownItem.class
+│       │           │   ├── NoxArmorItem.class
+│       │           │   ├── PacifistArmorItem.class
+│       │           │   ├── PlayerLeashItem$LeashData.class
+│       │           │   ├── PlayerLeashItem.class
+│       │           │   ├── PlayerSizeChangerItem.class
+│       │           │   ├── RainCurseHelmetItem.class
+│       │           │   └── VoidHoleItem.class
+│       │           └── mixin
+│       │               ├── AnvilImmovableMixin.class
+│       │               ├── BedrockMiningMixin.class
+│       │               ├── ImmovableMixin.class
+│       │               ├── KeepInventoryTotemMixin.class
+│       │               ├── LevitationBootsMixin.class
+│       │               ├── LongReachAxeRestrictionMixin.class
+│       │               └── MegaTorchSpawnPreventionMixin.class
+│       ├── customitems.mixins.json
+│       ├── data
+│       │   ├── customitems
+│       │   │   └── equipment
+│       │   │       └── meskar.json
+│       │   └── minecraft
+│       │       └── tags
+│       │           └── item
+│       │               ├── pickaxes.json
+│       │               └── shovels.json
+│       └── fabric.mod.json
+├── build
+│   ├── classes
+│   │   └── java
+│   │       └── main
+│   │           ├── com
+│   │           │   └── arminas
+│   │           │       └── customitems
+│   │           │           ├── blocks
+│   │           │           │   └── MegaTorchBlock.class
+│   │           │           ├── CustomItemsMod.class
+│   │           │           ├── items
+│   │           │           │   ├── BedrockPickaxeItem.class
+│   │           │           │   ├── CreeperRepellentItem.class
+│   │           │           │   ├── ElarionArmorItem.class
+│   │           │           │   ├── EnchantedClockItem.class
+│   │           │           │   ├── ExcavatorItem.class
+│   │           │           │   ├── ImmovableEnchantmentItem.class
+│   │           │           │   ├── InfiniteBucketItem.class
+│   │           │           │   ├── InvisibilityCloakItem.class
+│   │           │           │   ├── KeepInventoryTotemItem.class
+│   │           │           │   ├── LevitationBootsItem.class
+│   │           │           │   ├── LightningStrikerItem.class
+│   │           │           │   ├── LongReachAxeItem.class
+│   │           │           │   ├── MagicMirrorItem.class
+│   │           │           │   ├── MeskarArmorItem$1.class
+│   │           │           │   ├── MeskarArmorItem.class
+│   │           │           │   ├── MusicDiscOfLoveItem.class
+│   │           │           │   ├── NightVisionCrownItem.class
+│   │           │           │   ├── NoxArmorItem.class
+│   │           │           │   ├── PacifistArmorItem.class
+│   │           │           │   ├── PlayerLeashItem$LeashData.class
+│   │           │           │   ├── PlayerLeashItem.class
+│   │           │           │   ├── PlayerSizeChangerItem.class
+│   │           │           │   ├── RainCurseHelmetItem.class
+│   │           │           │   └── VoidHoleItem.class
+│   │           │           └── mixin
+│   │           │               ├── AnvilImmovableMixin.class
+│   │           │               ├── BedrockMiningMixin.class
+│   │           │               ├── ImmovableMixin.class
+│   │           │               ├── KeepInventoryTotemMixin.class
+│   │           │               ├── LevitationBootsMixin.class
+│   │           │               ├── LongReachAxeRestrictionMixin.class
+│   │           │               └── MegaTorchSpawnPreventionMixin.class
+│   │           └── custom-items-mod-refmap.json
+│   ├── devlibs
+│   │   ├── custom-items-mod-1.0.0-dev.jar
+│   │   └── custom-items-mod-1.0.0-sources.jar
+│   ├── generated
+│   │   └── sources
+│   │       ├── annotationProcessor
+│   │       │   └── java
+│   │       │       └── main
+│   │       └── headers
+│   │           └── java
+│   │               └── main
+│   ├── libs
+│   │   ├── custom-items-mod-1.0.0.jar
+│   │   └── custom-items-mod-1.0.0-sources.jar
+│   ├── loom-cache
+│   │   ├── argFiles
+│   │   │   └── runClient
+│   │   └── mixin-map-net.fabricmc.yarn.1_21_8.1.21.8+build.1-v2.main.tiny
+│   ├── processIncludeJars
+│   ├── reports
+│   │   └── problems
+│   │       └── problems-report.html
+│   ├── resources
+│   │   └── main
+│   │       ├── assets
+│   │       │   ├── customitems
+│   │       │   │   ├── blockstates
+│   │       │   │   │   └── mega_torch.json
+│   │       │   │   ├── items
+│   │       │   │   │   ├── bedrock_pickaxe.json
+│   │       │   │   │   ├── creeper_repellent.json
+│   │       │   │   │   ├── elarion_boots.json
+│   │       │   │   │   ├── elarion_chestplate.json
+│   │       │   │   │   ├── elarion_helmet.json
+│   │       │   │   │   ├── elarion_leggings.json
+│   │       │   │   │   ├── enchanted_clock.json
+│   │       │   │   │   ├── excavator.json
+│   │       │   │   │   ├── immovable_enchantment.json
+│   │       │   │   │   ├── infinite_lava_bucket.json
+│   │       │   │   │   ├── infinite_water_bucket.json
+│   │       │   │   │   ├── invisibility_cloak.json
+│   │       │   │   │   ├── keep_inventory_totem.json
+│   │       │   │   │   ├── levitation_boots.json
+│   │       │   │   │   ├── lightning_striker.json
+│   │       │   │   │   ├── long_reach_axe.json
+│   │       │   │   │   ├── magic_mirror.json
+│   │       │   │   │   ├── mega_torch.json
+│   │       │   │   │   ├── meskar_boots.json
+│   │       │   │   │   ├── meskar_chestplate.json
+│   │       │   │   │   ├── meskar_helmet.json
+│   │       │   │   │   ├── meskar_leggings.json
+│   │       │   │   │   ├── music_disc_of_love.json
+│   │       │   │   │   ├── night_vision_crown.json
+│   │       │   │   │   ├── nox_chestplate.json
+│   │       │   │   │   ├── nox_helmet.json
+│   │       │   │   │   ├── nox_leggings.json
+│   │       │   │   │   ├── pacifist_boots.json
+│   │       │   │   │   ├── pacifist_chestplate.json
+│   │       │   │   │   ├── pacifist_helmet.json
+│   │       │   │   │   ├── pacifist_leggings.json
+│   │       │   │   │   ├── player_leash.json
+│   │       │   │   │   ├── player_size_changer.json
+│   │       │   │   │   └── rain_curse_helmet.json
+│   │       │   │   ├── lang
+│   │       │   │   │   └── en_us.json
+│   │       │   │   ├── models
+│   │       │   │   │   ├── block
+│   │       │   │   │   │   └── mega_torch.json
+│   │       │   │   │   └── item
+│   │       │   │   │       ├── bedrock_pickaxe.json
+│   │       │   │   │       ├── creeper_repellent.json
+│   │       │   │   │       ├── elarion_boots.json
+│   │       │   │   │       ├── elarion_chestplate.json
+│   │       │   │   │       ├── elarion_helmet.json
+│   │       │   │   │       ├── elarion_leggings.json
+│   │       │   │   │       ├── enchanted_clock.json
+│   │       │   │   │       ├── excavator.json
+│   │       │   │   │       ├── immovable_enchantment.json
+│   │       │   │   │       ├── infinite_lava_bucket.json
+│   │       │   │   │       ├── infinite_water_bucket.json
+│   │       │   │   │       ├── invisibility_cloak.json
+│   │       │   │   │       ├── keep_inventory_totem.json
+│   │       │   │   │       ├── levitation_boots.json
+│   │       │   │   │       ├── lightning_striker.json
+│   │       │   │   │       ├── long_reach_axe.json
+│   │       │   │   │       ├── magic_mirror.json
+│   │       │   │   │       ├── mega_torch.json
+│   │       │   │   │       ├── meskar_boots.json
+│   │       │   │   │       ├── meskar_chestplate.json
+│   │       │   │   │       ├── meskar_helmet.json
+│   │       │   │   │       ├── meskar_leggings.json
+│   │       │   │   │       ├── music_disc_of_love.json
+│   │       │   │   │       ├── night_vision_crown.json
+│   │       │   │   │       ├── nox_chestplate.json
+│   │       │   │   │       ├── nox_helmet.json
+│   │       │   │   │       ├── nox_leggings.json
+│   │       │   │   │       ├── pacifist_boots.json
+│   │       │   │   │       ├── pacifist_chestplate.json
+│   │       │   │   │       ├── pacifist_helmet.json
+│   │       │   │   │       ├── pacifist_leggings.json
+│   │       │   │   │       ├── player_leash.json
+│   │       │   │   │       ├── player_size_changer.json
+│   │       │   │   │       └── rain_curse_helmet.json
+│   │       │   │   └── textures
+│   │       │   │       ├── item
+│   │       │   │       │   ├── bedrock_pickaxe.png
+│   │       │   │       │   ├── creeper_repellent.png
+│   │       │   │       │   ├── enchanted_clock.png
+│   │       │   │       │   ├── excavator.png
+│   │       │   │       │   ├── infinite_lava_bucket.png
+│   │       │   │       │   ├── infinite_water_bucket.png
+│   │       │   │       │   ├── lightning_striker.png
+│   │       │   │       │   ├── long_reach_axe.png
+│   │       │   │       │   ├── magic_mirror.png
+│   │       │   │       │   ├── mega_torch.png
+│   │       │   │       │   ├── meskar_boots.png
+│   │       │   │       │   ├── meskar_chestplate.png
+│   │       │   │       │   ├── meskar_helmet.png
+│   │       │   │       │   ├── meskar_leggings.png
+│   │       │   │       │   ├── player_leash.png
+│   │       │   │       │   └── player_size_changer.png
+│   │       │   │       └── models
+│   │       │   │           └── armor
+│   │       │   │               ├── meskar_layer_1.png
+│   │       │   │               └── meskar_layer_2.png
+│   │       │   └── modid
+│   │       │       └── icon.png
+│   │       ├── customitems.mixins.json
+│   │       ├── data
+│   │       │   ├── customitems
+│   │       │   │   └── equipment
+│   │       │   │       └── meskar.json
+│   │       │   └── minecraft
+│   │       │       └── tags
+│   │       │           └── item
+│   │       │               ├── pickaxes.json
+│   │       │               └── shovels.json
+│   │       └── fabric.mod.json
+│   └── tmp
+│       ├── compileJava
+│       │   └── previous-compilation-data.bin
+│       ├── jar
+│       │   └── MANIFEST.MF
+│       ├── remapJar
+│       │   └── MANIFEST.MF
+│       ├── remapSourcesJar
+│       │   └── MANIFEST.MF
+│       └── sourcesJar
+│           └── MANIFEST.MF
+├── build.gradle
+├── Compilation
+├── Configure
+├── gradle
+│   └── wrapper
+│       ├── gradle-wrapper.jar
+│       └── gradle-wrapper.properties
+├── gradle.properties
+├── gradlew
+├── gradlew.bat
+├── LICENSE
+├── notes
+├── OldBackups
+│   └── CustomItemsMod.java
+├── README.md
+├── run
+│   ├── command_history.txt
+│   ├── config
+│   │   └── fabric
+│   │       └── indigo-renderer.properties
+│   ├── crash-reports
+│   │   ├── crash-2025-10-10_21.08.08-client.txt
+│   │   ├── crash-2025-10-10_21.10.42-client.txt
+│   │   ├── crash-2025-10-10_21.11.28-client.txt
+│   │   ├── crash-2025-10-10_21.12.47-client.txt
+│   │   ├── crash-2025-10-10_21.16.26-client.txt
+│   │   ├── crash-2025-10-10_21.37.05-client.txt
+│   │   ├── crash-2025-10-13_21.31.27-client.txt
+│   │   ├── crash-2025-10-13_21.36.40-client.txt
+│   │   └── crash-2025-10-13_23.24.53-client.txt
+│   ├── data
+│   │   └── fabricDefaultResourcePacks.dat
+│   ├── downloads
+│   │   └── log.json
+│   ├── logs
+│   │   ├── 2025-10-10-1.log.gz
+│   │   ├── 2025-10-10-2.log.gz
+│   │   ├── 2025-10-10-3.log.gz
+│   │   ├── 2025-10-10-4.log.gz
+│   │   ├── 2025-10-10-5.log.gz
+│   │   ├── 2025-10-10-6.log.gz
+│   │   ├── 2025-10-11-1.log.gz
+│   │   ├── 2025-10-11-2.log.gz
+│   │   ├── 2025-10-11-3.log.gz
+│   │   ├── 2025-10-11-4.log.gz
+│   │   ├── 2025-10-11-5.log.gz
+│   │   ├── 2025-10-11-6.log.gz
+│   │   ├── 2025-10-13-1.log.gz
+│   │   ├── 2025-10-13-2.log.gz
+│   │   ├── 2025-10-13-3.log.gz
+│   │   ├── 2025-10-13-4.log.gz
+│   │   ├── 2025-10-13-5.log.gz
+│   │   ├── 2025-10-13-6.log.gz
+│   │   ├── 2025-10-13-7.log.gz
+│   │   ├── 2025-10-14-1.log.gz
+│   │   ├── 2025-10-14-2.log.gz
+│   │   ├── 2025-10-14-3.log.gz
+│   │   ├── 2025-10-14-4.log.gz
+│   │   ├── 2025-10-14-5.log.gz
+│   │   ├── 2025-10-14-6.log.gz
+│   │   ├── 2025-10-15-1.log.gz
+│   │   ├── 2025-10-15-2.log.gz
+│   │   ├── 2025-10-15-3.log.gz
+│   │   ├── 2025-10-15-4.log.gz
+│   │   ├── 2025-10-15-5.log.gz
+│   │   ├── 2025-10-15-6.log.gz
+│   │   ├── 2025-10-16-1.log.gz
+│   │   ├── 2025-10-16-2.log.gz
+│   │   ├── 2025-10-16-3.log.gz
+│   │   ├── 2025-10-16-4.log.gz
+│   │   ├── 2025-10-16-5.log.gz
+│   │   ├── 2025-10-16-6.log.gz
+│   │   ├── 2025-10-16-7.log.gz
+│   │   ├── debug-1.log.gz
+│   │   ├── debug-2.log.gz
+│   │   ├── debug-3.log.gz
+│   │   ├── debug-4.log.gz
+│   │   ├── debug-5.log.gz
+│   │   ├── debug.log
+│   │   ├── latest.log
+│   │   └── telemetry
+│   ├── mods
+│   ├── options.txt
+│   ├── resourcepacks
+│   ├── resources
+│   ├── saves
+│   │   ├── New World
+│   │   │   ├── advancements
+│   │   │   │   ├── 00b30fb1-4b45-3336-98e4-8adf600e5f5e.json
+│   │   │   │   ├── 02006724-8599-3350-ba13-0c0625a51a5e.json
+│   │   │   │   ├── 13e3d50f-de22-3147-8516-e5bdfb7eb52c.json
+│   │   │   │   ├── 19e1dbac-54cc-34fa-99b8-c2a0812b14c1.json
+│   │   │   │   ├── 26d3a8a7-c365-3f1b-98bd-1e86d16aa724.json
+│   │   │   │   ├── 3f18158e-f2c1-3129-a134-25632e6b98da.json
+│   │   │   │   ├── 4e36b848-09be-34a2-9bc7-7017a804cbc3.json
+│   │   │   │   ├── 618c707a-83d7-31ad-b075-bd98e2c75926.json
+│   │   │   │   ├── 792573f3-7356-38b9-b291-6ba6c7176e80.json
+│   │   │   │   ├── 93bfa0b6-cc14-3c0c-8efa-0bcc48245274.json
+│   │   │   │   ├── a87d2476-ff88-3799-a681-9605d7180f4f.json
+│   │   │   │   ├── d1b650bf-5f9c-37d3-a469-4d66d1968f90.json
+│   │   │   │   ├── dea644e0-8ac5-3c66-a811-a50bdc003ad8.json
+│   │   │   │   ├── f4642d2b-29f9-34b7-8b90-e6570e856434.json
+│   │   │   │   └── f61ca7c9-c051-37fb-bee7-11203541854b.json
+│   │   │   ├── data
+│   │   │   │   ├── chunks.dat
+│   │   │   │   ├── raids.dat
+│   │   │   │   ├── random_sequences.dat
+│   │   │   │   └── scoreboard.dat
+│   │   │   ├── datapacks
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       ├── chunks.dat
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       ├── chunks.dat
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── entities
+│   │   │   │   ├── r.0.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   └── r.-1.-1.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   ├── 00b30fb1-4b45-3336-98e4-8adf600e5f5e.dat
+│   │   │   │   ├── 00b30fb1-4b45-3336-98e4-8adf600e5f5e.dat_old
+│   │   │   │   ├── 02006724-8599-3350-ba13-0c0625a51a5e.dat
+│   │   │   │   ├── 02006724-8599-3350-ba13-0c0625a51a5e.dat_old
+│   │   │   │   ├── 13e3d50f-de22-3147-8516-e5bdfb7eb52c.dat
+│   │   │   │   ├── 13e3d50f-de22-3147-8516-e5bdfb7eb52c.dat_old
+│   │   │   │   ├── 19e1dbac-54cc-34fa-99b8-c2a0812b14c1.dat
+│   │   │   │   ├── 19e1dbac-54cc-34fa-99b8-c2a0812b14c1.dat_old
+│   │   │   │   ├── 26d3a8a7-c365-3f1b-98bd-1e86d16aa724.dat
+│   │   │   │   ├── 26d3a8a7-c365-3f1b-98bd-1e86d16aa724.dat_old
+│   │   │   │   ├── 3f18158e-f2c1-3129-a134-25632e6b98da.dat
+│   │   │   │   ├── 3f18158e-f2c1-3129-a134-25632e6b98da.dat_old
+│   │   │   │   ├── 4e36b848-09be-34a2-9bc7-7017a804cbc3.dat
+│   │   │   │   ├── 4e36b848-09be-34a2-9bc7-7017a804cbc3.dat_old
+│   │   │   │   ├── 618c707a-83d7-31ad-b075-bd98e2c75926.dat
+│   │   │   │   ├── 618c707a-83d7-31ad-b075-bd98e2c75926.dat_old
+│   │   │   │   ├── 792573f3-7356-38b9-b291-6ba6c7176e80.dat
+│   │   │   │   ├── 792573f3-7356-38b9-b291-6ba6c7176e80.dat_old
+│   │   │   │   ├── 93bfa0b6-cc14-3c0c-8efa-0bcc48245274.dat
+│   │   │   │   ├── 93bfa0b6-cc14-3c0c-8efa-0bcc48245274.dat_old
+│   │   │   │   ├── a87d2476-ff88-3799-a681-9605d7180f4f.dat
+│   │   │   │   ├── a87d2476-ff88-3799-a681-9605d7180f4f.dat_old
+│   │   │   │   ├── d1b650bf-5f9c-37d3-a469-4d66d1968f90.dat
+│   │   │   │   ├── d1b650bf-5f9c-37d3-a469-4d66d1968f90.dat_old
+│   │   │   │   ├── dea644e0-8ac5-3c66-a811-a50bdc003ad8.dat
+│   │   │   │   ├── dea644e0-8ac5-3c66-a811-a50bdc003ad8.dat_old
+│   │   │   │   ├── f4642d2b-29f9-34b7-8b90-e6570e856434.dat
+│   │   │   │   ├── f4642d2b-29f9-34b7-8b90-e6570e856434.dat_old
+│   │   │   │   ├── f61ca7c9-c051-37fb-bee7-11203541854b.dat
+│   │   │   │   └── f61ca7c9-c051-37fb-bee7-11203541854b.dat_old
+│   │   │   ├── poi
+│   │   │   │   ├── r.0.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   ├── r.0.-2.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.-2.mca
+│   │   │   │   ├── r.-2.0.mca
+│   │   │   │   ├── r.-2.-1.mca
+│   │   │   │   └── r.-2.-2.mca
+│   │   │   ├── region
+│   │   │   │   ├── r.0.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   ├── r.0.-2.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.-2.mca
+│   │   │   │   ├── r.-2.0.mca
+│   │   │   │   ├── r.-2.-1.mca
+│   │   │   │   └── r.-2.-2.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       ├── 00b30fb1-4b45-3336-98e4-8adf600e5f5e.json
+│   │   │       ├── 02006724-8599-3350-ba13-0c0625a51a5e.json
+│   │   │       ├── 13e3d50f-de22-3147-8516-e5bdfb7eb52c.json
+│   │   │       ├── 19e1dbac-54cc-34fa-99b8-c2a0812b14c1.json
+│   │   │       ├── 26d3a8a7-c365-3f1b-98bd-1e86d16aa724.json
+│   │   │       ├── 3f18158e-f2c1-3129-a134-25632e6b98da.json
+│   │   │       ├── 4e36b848-09be-34a2-9bc7-7017a804cbc3.json
+│   │   │       ├── 618c707a-83d7-31ad-b075-bd98e2c75926.json
+│   │   │       ├── 792573f3-7356-38b9-b291-6ba6c7176e80.json
+│   │   │       ├── 93bfa0b6-cc14-3c0c-8efa-0bcc48245274.json
+│   │   │       ├── a87d2476-ff88-3799-a681-9605d7180f4f.json
+│   │   │       ├── d1b650bf-5f9c-37d3-a469-4d66d1968f90.json
+│   │   │       ├── dea644e0-8ac5-3c66-a811-a50bdc003ad8.json
+│   │   │       ├── f4642d2b-29f9-34b7-8b90-e6570e856434.json
+│   │   │       └── f61ca7c9-c051-37fb-bee7-11203541854b.json
+│   │   ├── New World (1)
+│   │   │   ├── advancements
+│   │   │   │   ├── 01986ee6-ca3c-3b64-bdcd-02039da5963f.json
+│   │   │   │   ├── 3f18158e-f2c1-3129-a134-25632e6b98da.json
+│   │   │   │   ├── 79804575-3cdf-34b1-8aa3-c1036031e749.json
+│   │   │   │   ├── a3e619b4-d03e-3df6-bc8e-533c5d67e6da.json
+│   │   │   │   ├── d1b650bf-5f9c-37d3-a469-4d66d1968f90.json
+│   │   │   │   ├── e9573f2b-d40d-3861-93a9-09f57907533d.json
+│   │   │   │   ├── f4642d2b-29f9-34b7-8b90-e6570e856434.json
+│   │   │   │   └── f8ecce46-2a8b-3dd7-b17c-715cc94801bb.json
+│   │   │   ├── data
+│   │   │   │   ├── chunks.dat
+│   │   │   │   ├── raids.dat
+│   │   │   │   ├── random_sequences.dat
+│   │   │   │   └── scoreboard.dat
+│   │   │   ├── datapacks
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       ├── chunks.dat
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       ├── chunks.dat
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── entities
+│   │   │   │   ├── r.0.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   └── r.-1.-1.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   ├── 01986ee6-ca3c-3b64-bdcd-02039da5963f.dat
+│   │   │   │   ├── 01986ee6-ca3c-3b64-bdcd-02039da5963f.dat_old
+│   │   │   │   ├── 3f18158e-f2c1-3129-a134-25632e6b98da.dat
+│   │   │   │   ├── 3f18158e-f2c1-3129-a134-25632e6b98da.dat_old
+│   │   │   │   ├── 79804575-3cdf-34b1-8aa3-c1036031e749.dat
+│   │   │   │   ├── 79804575-3cdf-34b1-8aa3-c1036031e749.dat_old
+│   │   │   │   ├── a3e619b4-d03e-3df6-bc8e-533c5d67e6da.dat
+│   │   │   │   ├── a3e619b4-d03e-3df6-bc8e-533c5d67e6da.dat_old
+│   │   │   │   ├── d1b650bf-5f9c-37d3-a469-4d66d1968f90.dat
+│   │   │   │   ├── d1b650bf-5f9c-37d3-a469-4d66d1968f90.dat_old
+│   │   │   │   ├── e9573f2b-d40d-3861-93a9-09f57907533d.dat
+│   │   │   │   ├── e9573f2b-d40d-3861-93a9-09f57907533d.dat_old
+│   │   │   │   ├── f4642d2b-29f9-34b7-8b90-e6570e856434.dat
+│   │   │   │   ├── f4642d2b-29f9-34b7-8b90-e6570e856434.dat_old
+│   │   │   │   ├── f8ecce46-2a8b-3dd7-b17c-715cc94801bb.dat
+│   │   │   │   └── f8ecce46-2a8b-3dd7-b17c-715cc94801bb.dat_old
+│   │   │   ├── poi
+│   │   │   │   ├── r.0.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   ├── r.0.-2.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   └── r.-1.-2.mca
+│   │   │   ├── region
+│   │   │   │   ├── r.0.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   ├── r.0.-2.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   └── r.-1.-2.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       ├── 01986ee6-ca3c-3b64-bdcd-02039da5963f.json
+│   │   │       ├── 3f18158e-f2c1-3129-a134-25632e6b98da.json
+│   │   │       ├── 79804575-3cdf-34b1-8aa3-c1036031e749.json
+│   │   │       ├── a3e619b4-d03e-3df6-bc8e-533c5d67e6da.json
+│   │   │       ├── d1b650bf-5f9c-37d3-a469-4d66d1968f90.json
+│   │   │       ├── e9573f2b-d40d-3861-93a9-09f57907533d.json
+│   │   │       ├── f4642d2b-29f9-34b7-8b90-e6570e856434.json
+│   │   │       └── f8ecce46-2a8b-3dd7-b17c-715cc94801bb.json
+│   │   └── New World (2)
+│   │       ├── advancements
+│   │       │   ├── 00bb7f76-47ca-3891-96fe-03177d2fac78.json
+│   │       │   ├── 02c2b441-e501-39de-91db-ef2392b0ea91.json
+│   │       │   ├── 15ed0ee5-be80-3fc7-a560-57720b198cde.json
+│   │       │   ├── 184a029e-ad3d-3abd-8a1a-c044d35081d5.json
+│   │       │   ├── 1f3c4999-135a-3409-82bf-957837de1473.json
+│   │       │   ├── 25887e3a-1ce2-3acf-9352-3d844017a709.json
+│   │       │   ├── 2654e3c3-150d-3857-a426-0b141796a4e0.json
+│   │       │   ├── 28401ba7-dc22-34de-936c-d10dd3435a89.json
+│   │       │   ├── 29b47250-4236-34ae-8b46-7341b800b727.json
+│   │       │   ├── 2fadf78c-df6e-3f69-9afe-653fe25a83d0.json
+│   │       │   ├── 352a2219-a032-396a-9556-4b75f1d6ec41.json
+│   │       │   ├── 37196d8f-36df-357d-b90d-2af59c6852f6.json
+│   │       │   ├── 37e4a5df-2479-34b7-be52-2f491341f6b1.json
+│   │       │   ├── 449546f9-463a-3959-807a-caed6d7d3cca.json
+│   │       │   ├── 44d903f8-18c4-31d1-b8f3-054c7e2bcb1f.json
+│   │       │   ├── 44e8d65a-a4b2-3c63-9ef0-950bb5685028.json
+│   │       │   ├── 453f7d61-95c2-3540-9f32-1609f539a60e.json
+│   │       │   ├── 483a9f6c-d89c-3cd9-9ee4-92f25a76c0c5.json
+│   │       │   ├── 4ef2c8ae-f327-362c-9965-7aefe13435d8.json
+│   │       │   ├── 50e1ab02-92db-38bb-86bf-431939b828b5.json
+│   │       │   ├── 55199b58-d04f-3d22-9ce2-5472509a024b.json
+│   │       │   ├── 56194db1-2459-3533-bada-8561030dd064.json
+│   │       │   ├── 5d6f5056-9d82-3950-9ee4-6a4e4ed3cf33.json
+│   │       │   ├── 5f90bf1f-575d-3542-89d7-731859eee6f2.json
+│   │       │   ├── 5f97b8e7-1c17-34e1-ba31-af3a61d45498.json
+│   │       │   ├── 66157e7a-53e0-3299-9208-7674efd706f9.json
+│   │       │   ├── 69715e5e-1775-3a6c-8b64-1d82bcbbe688.json
+│   │       │   ├── 6b70ab1d-ea1f-3080-82f2-6a9952eea911.json
+│   │       │   ├── 6df1631d-0099-3a53-b895-83292d859c0d.json
+│   │       │   ├── 73e86b1c-09ff-3572-8fd3-6ef90ffece87.json
+│   │       │   ├── 77058a27-9ed9-3577-ba3a-f426b243548e.json
+│   │       │   ├── 79588fdd-6216-324d-ac44-68b387fcfb5c.json
+│   │       │   ├── 79804575-3cdf-34b1-8aa3-c1036031e749.json
+│   │       │   ├── 7a3400be-e31a-307d-9fe4-43aac536397b.json
+│   │       │   ├── 7c860150-b37d-33df-82cf-c73f863934ed.json
+│   │       │   ├── 909ca267-1200-3a4b-b154-ac49c5d6bf14.json
+│   │       │   ├── 94cce2b9-df97-3b51-a97b-9838f894b678.json
+│   │       │   ├── 98baa43b-a62e-3d66-8ee8-0933f53e227d.json
+│   │       │   ├── 9a3e00a5-5f02-3e54-a9f0-2e9c904f0bd5.json
+│   │       │   ├── a5a8f223-bd67-3916-8410-d423aaebf2d5.json
+│   │       │   ├── ac813ddb-b155-3ee2-ab2a-d375fb559a6a.json
+│   │       │   ├── b31fadf2-d5d5-36b6-a9c6-26ad19735f31.json
+│   │       │   ├── b407f19b-cb0e-3acd-945a-df58aa7d7c7d.json
+│   │       │   ├── b4af1ef6-4402-3592-bf8a-f26295105c46.json
+│   │       │   ├── bc3e28b6-7ce2-3598-9156-cbc22efaa5b0.json
+│   │       │   ├── bfc3689a-f20e-3bc2-bef0-1081426b0c68.json
+│   │       │   ├── c9700ac2-fb69-36ca-b322-09edfc5786fb.json
+│   │       │   ├── ca200422-e977-3e4c-ad0b-8fd2f35df23f.json
+│   │       │   ├── d0041cd1-c9e4-384c-a08c-a7b98240e689.json
+│   │       │   ├── d566deca-6b21-32cb-af90-4edf09eeac2e.json
+│   │       │   ├── da6fa5b1-bd84-361d-8771-656d46818daa.json
+│   │       │   ├── de2b0524-f0fe-3ddf-9581-f7fcb562ed9e.json
+│   │       │   ├── dfa57433-6d23-31fd-a282-bdca1175e553.json
+│   │       │   ├── e479674e-ef3e-3736-9f9e-94f79aafe9d7.json
+│   │       │   ├── e879cd92-2843-3668-b364-5d9cff074bc0.json
+│   │       │   ├── ead290bb-bad9-36fc-b265-db734c4eb7d4.json
+│   │       │   ├── f8b7c1e1-d566-3516-8850-92f4cb81fecd.json
+│   │       │   ├── fa57a584-be0c-37cc-aa91-b7d78367c493.json
+│   │       │   ├── fc13d9f9-a806-3ae0-82c2-ce24ef162c15.json
+│   │       │   ├── fc1768ff-17ae-39e8-bef2-f3e0d98306ba.json
+│   │       │   ├── fd2b0ed7-411b-3fc7-aa79-261670dbe34f.json
+│   │       │   └── fd31ce15-3baa-3523-8ee4-307bb606ee39.json
+│   │       ├── data
+│   │       │   ├── chunks.dat
+│   │       │   ├── raids.dat
+│   │       │   ├── random_sequences.dat
+│   │       │   └── scoreboard.dat
+│   │       ├── datapacks
+│   │       ├── DIM-1
+│   │       │   └── data
+│   │       │       ├── chunks.dat
+│   │       │       └── raids.dat
+│   │       ├── DIM1
+│   │       │   └── data
+│   │       │       ├── chunks.dat
+│   │       │       └── raids_end.dat
+│   │       ├── entities
+│   │       │   ├── r.0.0.mca
+│   │       │   ├── r.0.-1.mca
+│   │       │   ├── r.-1.0.mca
+│   │       │   ├── r.1.0.mca
+│   │       │   ├── r.-1.-1.mca
+│   │       │   ├── r.1.-1.mca
+│   │       │   ├── r.-2.0.mca
+│   │       │   └── r.-2.-1.mca
+│   │       ├── icon.png
+│   │       ├── level.dat
+│   │       ├── level.dat_old
+│   │       ├── playerdata
+│   │       │   ├── 00bb7f76-47ca-3891-96fe-03177d2fac78.dat
+│   │       │   ├── 00bb7f76-47ca-3891-96fe-03177d2fac78.dat_old
+│   │       │   ├── 02c2b441-e501-39de-91db-ef2392b0ea91.dat
+│   │       │   ├── 02c2b441-e501-39de-91db-ef2392b0ea91.dat_old
+│   │       │   ├── 15ed0ee5-be80-3fc7-a560-57720b198cde.dat
+│   │       │   ├── 15ed0ee5-be80-3fc7-a560-57720b198cde.dat_old
+│   │       │   ├── 184a029e-ad3d-3abd-8a1a-c044d35081d5.dat
+│   │       │   ├── 184a029e-ad3d-3abd-8a1a-c044d35081d5.dat_old
+│   │       │   ├── 1f3c4999-135a-3409-82bf-957837de1473.dat
+│   │       │   ├── 1f3c4999-135a-3409-82bf-957837de1473.dat_old
+│   │       │   ├── 25887e3a-1ce2-3acf-9352-3d844017a709.dat
+│   │       │   ├── 25887e3a-1ce2-3acf-9352-3d844017a709.dat_old
+│   │       │   ├── 2654e3c3-150d-3857-a426-0b141796a4e0.dat
+│   │       │   ├── 2654e3c3-150d-3857-a426-0b141796a4e0.dat_old
+│   │       │   ├── 28401ba7-dc22-34de-936c-d10dd3435a89.dat
+│   │       │   ├── 28401ba7-dc22-34de-936c-d10dd3435a89.dat_old
+│   │       │   ├── 29b47250-4236-34ae-8b46-7341b800b727.dat
+│   │       │   ├── 29b47250-4236-34ae-8b46-7341b800b727.dat_old
+│   │       │   ├── 2fadf78c-df6e-3f69-9afe-653fe25a83d0.dat
+│   │       │   ├── 2fadf78c-df6e-3f69-9afe-653fe25a83d0.dat_old
+│   │       │   ├── 352a2219-a032-396a-9556-4b75f1d6ec41.dat
+│   │       │   ├── 352a2219-a032-396a-9556-4b75f1d6ec41.dat_old
+│   │       │   ├── 37196d8f-36df-357d-b90d-2af59c6852f6.dat
+│   │       │   ├── 37196d8f-36df-357d-b90d-2af59c6852f6.dat_old
+│   │       │   ├── 37e4a5df-2479-34b7-be52-2f491341f6b1.dat
+│   │       │   ├── 37e4a5df-2479-34b7-be52-2f491341f6b1.dat_old
+│   │       │   ├── 449546f9-463a-3959-807a-caed6d7d3cca.dat
+│   │       │   ├── 449546f9-463a-3959-807a-caed6d7d3cca.dat_old
+│   │       │   ├── 44d903f8-18c4-31d1-b8f3-054c7e2bcb1f.dat
+│   │       │   ├── 44e8d65a-a4b2-3c63-9ef0-950bb5685028.dat
+│   │       │   ├── 44e8d65a-a4b2-3c63-9ef0-950bb5685028.dat_old
+│   │       │   ├── 453f7d61-95c2-3540-9f32-1609f539a60e.dat
+│   │       │   ├── 453f7d61-95c2-3540-9f32-1609f539a60e.dat_old
+│   │       │   ├── 483a9f6c-d89c-3cd9-9ee4-92f25a76c0c5.dat
+│   │       │   ├── 483a9f6c-d89c-3cd9-9ee4-92f25a76c0c5.dat_old
+│   │       │   ├── 4ef2c8ae-f327-362c-9965-7aefe13435d8.dat
+│   │       │   ├── 4ef2c8ae-f327-362c-9965-7aefe13435d8.dat_old
+│   │       │   ├── 50e1ab02-92db-38bb-86bf-431939b828b5.dat
+│   │       │   ├── 50e1ab02-92db-38bb-86bf-431939b828b5.dat_old
+│   │       │   ├── 55199b58-d04f-3d22-9ce2-5472509a024b.dat
+│   │       │   ├── 55199b58-d04f-3d22-9ce2-5472509a024b.dat_old
+│   │       │   ├── 56194db1-2459-3533-bada-8561030dd064.dat
+│   │       │   ├── 56194db1-2459-3533-bada-8561030dd064.dat_old
+│   │       │   ├── 5d6f5056-9d82-3950-9ee4-6a4e4ed3cf33.dat
+│   │       │   ├── 5d6f5056-9d82-3950-9ee4-6a4e4ed3cf33.dat_old
+│   │       │   ├── 5f90bf1f-575d-3542-89d7-731859eee6f2.dat
+│   │       │   ├── 5f90bf1f-575d-3542-89d7-731859eee6f2.dat_old
+│   │       │   ├── 5f97b8e7-1c17-34e1-ba31-af3a61d45498.dat
+│   │       │   ├── 5f97b8e7-1c17-34e1-ba31-af3a61d45498.dat_old
+│   │       │   ├── 66157e7a-53e0-3299-9208-7674efd706f9.dat
+│   │       │   ├── 66157e7a-53e0-3299-9208-7674efd706f9.dat_old
+│   │       │   ├── 69715e5e-1775-3a6c-8b64-1d82bcbbe688.dat
+│   │       │   ├── 69715e5e-1775-3a6c-8b64-1d82bcbbe688.dat_old
+│   │       │   ├── 6b70ab1d-ea1f-3080-82f2-6a9952eea911.dat
+│   │       │   ├── 6b70ab1d-ea1f-3080-82f2-6a9952eea911.dat_old
+│   │       │   ├── 6df1631d-0099-3a53-b895-83292d859c0d.dat
+│   │       │   ├── 6df1631d-0099-3a53-b895-83292d859c0d.dat_old
+│   │       │   ├── 73e86b1c-09ff-3572-8fd3-6ef90ffece87.dat
+│   │       │   ├── 73e86b1c-09ff-3572-8fd3-6ef90ffece87.dat_old
+│   │       │   ├── 77058a27-9ed9-3577-ba3a-f426b243548e.dat
+│   │       │   ├── 77058a27-9ed9-3577-ba3a-f426b243548e.dat_old
+│   │       │   ├── 79588fdd-6216-324d-ac44-68b387fcfb5c.dat
+│   │       │   ├── 79588fdd-6216-324d-ac44-68b387fcfb5c.dat_old
+│   │       │   ├── 79804575-3cdf-34b1-8aa3-c1036031e749.dat
+│   │       │   ├── 79804575-3cdf-34b1-8aa3-c1036031e749.dat_old
+│   │       │   ├── 7a3400be-e31a-307d-9fe4-43aac536397b.dat
+│   │       │   ├── 7a3400be-e31a-307d-9fe4-43aac536397b.dat_old
+│   │       │   ├── 7c860150-b37d-33df-82cf-c73f863934ed.dat
+│   │       │   ├── 7c860150-b37d-33df-82cf-c73f863934ed.dat_old
+│   │       │   ├── 909ca267-1200-3a4b-b154-ac49c5d6bf14.dat
+│   │       │   ├── 909ca267-1200-3a4b-b154-ac49c5d6bf14.dat_old
+│   │       │   ├── 94cce2b9-df97-3b51-a97b-9838f894b678.dat
+│   │       │   ├── 94cce2b9-df97-3b51-a97b-9838f894b678.dat_old
+│   │       │   ├── 98baa43b-a62e-3d66-8ee8-0933f53e227d.dat
+│   │       │   ├── 98baa43b-a62e-3d66-8ee8-0933f53e227d.dat_old
+│   │       │   ├── 9a3e00a5-5f02-3e54-a9f0-2e9c904f0bd5.dat
+│   │       │   ├── 9a3e00a5-5f02-3e54-a9f0-2e9c904f0bd5.dat_old
+│   │       │   ├── a5a8f223-bd67-3916-8410-d423aaebf2d5.dat
+│   │       │   ├── a5a8f223-bd67-3916-8410-d423aaebf2d5.dat_old
+│   │       │   ├── ac813ddb-b155-3ee2-ab2a-d375fb559a6a.dat
+│   │       │   ├── ac813ddb-b155-3ee2-ab2a-d375fb559a6a.dat_old
+│   │       │   ├── b31fadf2-d5d5-36b6-a9c6-26ad19735f31.dat
+│   │       │   ├── b31fadf2-d5d5-36b6-a9c6-26ad19735f31.dat_old
+│   │       │   ├── b407f19b-cb0e-3acd-945a-df58aa7d7c7d.dat
+│   │       │   ├── b407f19b-cb0e-3acd-945a-df58aa7d7c7d.dat_old
+│   │       │   ├── b4af1ef6-4402-3592-bf8a-f26295105c46.dat
+│   │       │   ├── b4af1ef6-4402-3592-bf8a-f26295105c46.dat_old
+│   │       │   ├── bc3e28b6-7ce2-3598-9156-cbc22efaa5b0.dat
+│   │       │   ├── bfc3689a-f20e-3bc2-bef0-1081426b0c68.dat
+│   │       │   ├── bfc3689a-f20e-3bc2-bef0-1081426b0c68.dat_old
+│   │       │   ├── c9700ac2-fb69-36ca-b322-09edfc5786fb.dat
+│   │       │   ├── c9700ac2-fb69-36ca-b322-09edfc5786fb.dat_old
+│   │       │   ├── ca200422-e977-3e4c-ad0b-8fd2f35df23f.dat
+│   │       │   ├── ca200422-e977-3e4c-ad0b-8fd2f35df23f.dat_old
+│   │       │   ├── d0041cd1-c9e4-384c-a08c-a7b98240e689.dat
+│   │       │   ├── d0041cd1-c9e4-384c-a08c-a7b98240e689.dat_old
+│   │       │   ├── d566deca-6b21-32cb-af90-4edf09eeac2e.dat
+│   │       │   ├── d566deca-6b21-32cb-af90-4edf09eeac2e.dat_old
+│   │       │   ├── da6fa5b1-bd84-361d-8771-656d46818daa.dat
+│   │       │   ├── da6fa5b1-bd84-361d-8771-656d46818daa.dat_old
+│   │       │   ├── de2b0524-f0fe-3ddf-9581-f7fcb562ed9e.dat
+│   │       │   ├── de2b0524-f0fe-3ddf-9581-f7fcb562ed9e.dat_old
+│   │       │   ├── dfa57433-6d23-31fd-a282-bdca1175e553.dat
+│   │       │   ├── e479674e-ef3e-3736-9f9e-94f79aafe9d7.dat
+│   │       │   ├── e479674e-ef3e-3736-9f9e-94f79aafe9d7.dat_old
+│   │       │   ├── e879cd92-2843-3668-b364-5d9cff074bc0.dat
+│   │       │   ├── e879cd92-2843-3668-b364-5d9cff074bc0.dat_old
+│   │       │   ├── ead290bb-bad9-36fc-b265-db734c4eb7d4.dat
+│   │       │   ├── ead290bb-bad9-36fc-b265-db734c4eb7d4.dat_old
+│   │       │   ├── f8b7c1e1-d566-3516-8850-92f4cb81fecd.dat
+│   │       │   ├── f8b7c1e1-d566-3516-8850-92f4cb81fecd.dat_old
+│   │       │   ├── fa57a584-be0c-37cc-aa91-b7d78367c493.dat
+│   │       │   ├── fa57a584-be0c-37cc-aa91-b7d78367c493.dat_old
+│   │       │   ├── fc13d9f9-a806-3ae0-82c2-ce24ef162c15.dat
+│   │       │   ├── fc13d9f9-a806-3ae0-82c2-ce24ef162c15.dat_old
+│   │       │   ├── fc1768ff-17ae-39e8-bef2-f3e0d98306ba.dat
+│   │       │   ├── fc1768ff-17ae-39e8-bef2-f3e0d98306ba.dat_old
+│   │       │   ├── fd2b0ed7-411b-3fc7-aa79-261670dbe34f.dat
+│   │       │   ├── fd2b0ed7-411b-3fc7-aa79-261670dbe34f.dat_old
+│   │       │   ├── fd31ce15-3baa-3523-8ee4-307bb606ee39.dat
+│   │       │   └── fd31ce15-3baa-3523-8ee4-307bb606ee39.dat_old
+│   │       ├── poi
+│   │       │   ├── r.0.0.mca
+│   │       │   ├── r.0.-1.mca
+│   │       │   ├── r.0.1.mca
+│   │       │   ├── r.0.-2.mca
+│   │       │   ├── r.-1.0.mca
+│   │       │   ├── r.1.0.mca
+│   │       │   ├── r.-1.-1.mca
+│   │       │   ├── r.-1.1.mca
+│   │       │   ├── r.1.-1.mca
+│   │       │   ├── r.-1.-2.mca
+│   │       │   ├── r.1.-2.mca
+│   │       │   ├── r.-2.0.mca
+│   │       │   ├── r.-2.-1.mca
+│   │       │   └── r.-2.1.mca
+│   │       ├── region
+│   │       │   ├── r.0.0.mca
+│   │       │   ├── r.0.-1.mca
+│   │       │   ├── r.0.1.mca
+│   │       │   ├── r.0.-2.mca
+│   │       │   ├── r.-1.0.mca
+│   │       │   ├── r.1.0.mca
+│   │       │   ├── r.-1.-1.mca
+│   │       │   ├── r.-1.1.mca
+│   │       │   ├── r.1.-1.mca
+│   │       │   ├── r.-1.-2.mca
+│   │       │   ├── r.1.-2.mca
+│   │       │   ├── r.-2.0.mca
+│   │       │   ├── r.-2.-1.mca
+│   │       │   └── r.-2.1.mca
+│   │       ├── session.lock
+│   │       └── stats
+│   │           ├── 00bb7f76-47ca-3891-96fe-03177d2fac78.json
+│   │           ├── 02c2b441-e501-39de-91db-ef2392b0ea91.json
+│   │           ├── 15ed0ee5-be80-3fc7-a560-57720b198cde.json
+│   │           ├── 184a029e-ad3d-3abd-8a1a-c044d35081d5.json
+│   │           ├── 1f3c4999-135a-3409-82bf-957837de1473.json
+│   │           ├── 25887e3a-1ce2-3acf-9352-3d844017a709.json
+│   │           ├── 2654e3c3-150d-3857-a426-0b141796a4e0.json
+│   │           ├── 28401ba7-dc22-34de-936c-d10dd3435a89.json
+│   │           ├── 29b47250-4236-34ae-8b46-7341b800b727.json
+│   │           ├── 2fadf78c-df6e-3f69-9afe-653fe25a83d0.json
+│   │           ├── 352a2219-a032-396a-9556-4b75f1d6ec41.json
+│   │           ├── 37196d8f-36df-357d-b90d-2af59c6852f6.json
+│   │           ├── 37e4a5df-2479-34b7-be52-2f491341f6b1.json
+│   │           ├── 449546f9-463a-3959-807a-caed6d7d3cca.json
+│   │           ├── 44d903f8-18c4-31d1-b8f3-054c7e2bcb1f.json
+│   │           ├── 44e8d65a-a4b2-3c63-9ef0-950bb5685028.json
+│   │           ├── 453f7d61-95c2-3540-9f32-1609f539a60e.json
+│   │           ├── 483a9f6c-d89c-3cd9-9ee4-92f25a76c0c5.json
+│   │           ├── 4ef2c8ae-f327-362c-9965-7aefe13435d8.json
+│   │           ├── 50e1ab02-92db-38bb-86bf-431939b828b5.json
+│   │           ├── 55199b58-d04f-3d22-9ce2-5472509a024b.json
+│   │           ├── 56194db1-2459-3533-bada-8561030dd064.json
+│   │           ├── 5d6f5056-9d82-3950-9ee4-6a4e4ed3cf33.json
+│   │           ├── 5f90bf1f-575d-3542-89d7-731859eee6f2.json
+│   │           ├── 5f97b8e7-1c17-34e1-ba31-af3a61d45498.json
+│   │           ├── 66157e7a-53e0-3299-9208-7674efd706f9.json
+│   │           ├── 69715e5e-1775-3a6c-8b64-1d82bcbbe688.json
+│   │           ├── 6b70ab1d-ea1f-3080-82f2-6a9952eea911.json
+│   │           ├── 6df1631d-0099-3a53-b895-83292d859c0d.json
+│   │           ├── 73e86b1c-09ff-3572-8fd3-6ef90ffece87.json
+│   │           ├── 77058a27-9ed9-3577-ba3a-f426b243548e.json
+│   │           ├── 79588fdd-6216-324d-ac44-68b387fcfb5c.json
+│   │           ├── 79804575-3cdf-34b1-8aa3-c1036031e749.json
+│   │           ├── 7a3400be-e31a-307d-9fe4-43aac536397b.json
+│   │           ├── 7c860150-b37d-33df-82cf-c73f863934ed.json
+│   │           ├── 909ca267-1200-3a4b-b154-ac49c5d6bf14.json
+│   │           ├── 94cce2b9-df97-3b51-a97b-9838f894b678.json
+│   │           ├── 98baa43b-a62e-3d66-8ee8-0933f53e227d.json
+│   │           ├── 9a3e00a5-5f02-3e54-a9f0-2e9c904f0bd5.json
+│   │           ├── a5a8f223-bd67-3916-8410-d423aaebf2d5.json
+│   │           ├── ac813ddb-b155-3ee2-ab2a-d375fb559a6a.json
+│   │           ├── b31fadf2-d5d5-36b6-a9c6-26ad19735f31.json
+│   │           ├── b407f19b-cb0e-3acd-945a-df58aa7d7c7d.json
+│   │           ├── b4af1ef6-4402-3592-bf8a-f26295105c46.json
+│   │           ├── bc3e28b6-7ce2-3598-9156-cbc22efaa5b0.json
+│   │           ├── bfc3689a-f20e-3bc2-bef0-1081426b0c68.json
+│   │           ├── c9700ac2-fb69-36ca-b322-09edfc5786fb.json
+│   │           ├── ca200422-e977-3e4c-ad0b-8fd2f35df23f.json
+│   │           ├── d0041cd1-c9e4-384c-a08c-a7b98240e689.json
+│   │           ├── d566deca-6b21-32cb-af90-4edf09eeac2e.json
+│   │           ├── da6fa5b1-bd84-361d-8771-656d46818daa.json
+│   │           ├── de2b0524-f0fe-3ddf-9581-f7fcb562ed9e.json
+│   │           ├── dfa57433-6d23-31fd-a282-bdca1175e553.json
+│   │           ├── e479674e-ef3e-3736-9f9e-94f79aafe9d7.json
+│   │           ├── e879cd92-2843-3668-b364-5d9cff074bc0.json
+│   │           ├── ead290bb-bad9-36fc-b265-db734c4eb7d4.json
+│   │           ├── f8b7c1e1-d566-3516-8850-92f4cb81fecd.json
+│   │           ├── fa57a584-be0c-37cc-aa91-b7d78367c493.json
+│   │           ├── fc13d9f9-a806-3ae0-82c2-ce24ef162c15.json
+│   │           ├── fc1768ff-17ae-39e8-bef2-f3e0d98306ba.json
+│   │           ├── fd2b0ed7-411b-3fc7-aa79-261670dbe34f.json
+│   │           └── fd31ce15-3baa-3523-8ee4-307bb606ee39.json
+│   ├── servers.dat
+│   ├── servers.dat_old
+│   └── usercache.json
+├── settings.gradle
+├── src
+│   └── main
+│       ├── java
+│       │   └── com
+│       │       └── arminas
+│       │           └── customitems
+│       │               ├── blocks
+│       │               │   └── MegaTorchBlock.java
+│       │               ├── CustomItemsMod.java
+│       │               ├── items
+│       │               │   ├── BedrockPickaxeItem.java
+│       │               │   ├── CreeperRepellentItem.java
+│       │               │   ├── ElarionArmorItem.java
+│       │               │   ├── EnchantedClockItem.java
+│       │               │   ├── ExcavatorItem.java
+│       │               │   ├── ImmovableEnchantmentItem.java
+│       │               │   ├── InfiniteBucketItem.java
+│       │               │   ├── InvisibilityCloakItem.java
+│       │               │   ├── KeepInventoryTotemItem.java
+│       │               │   ├── LevitationBootsItem.java
+│       │               │   ├── LightningStrikerItem.java
+│       │               │   ├── LongReachAxeItem.java
+│       │               │   ├── MagicMirrorItem.java
+│       │               │   ├── MeskarArmorItem.java
+│       │               │   ├── MusicDiscOfLoveItem.java
+│       │               │   ├── NightVisionCrownItem.java
+│       │               │   ├── NoxArmorItem.java
+│       │               │   ├── PacifistArmorItem.java
+│       │               │   ├── PlayerLeashItem.java
+│       │               │   ├── PlayerSizeChangerItem.java
+│       │               │   ├── RainCurseHelmetItem.java
+│       │               │   └── VoidHoleItem.java
+│       │               └── mixin
+│       │                   ├── AnvilImmovableMixin.java
+│       │                   ├── BedrockMiningMixin.java
+│       │                   ├── ImmovableMixin.java
+│       │                   ├── KeepInventoryTotemMixin.java
+│       │                   ├── LevitationBootsMixin.java
+│       │                   ├── LongReachAxeRestrictionMixin.java
+│       │                   └── MegaTorchSpawnPreventionMixin.java
+│       └── resources
+│           ├── assets
+│           │   ├── customitems
+│           │   │   ├── blockstates
+│           │   │   │   └── mega_torch.json
+│           │   │   ├── items
+│           │   │   │   ├── bedrock_pickaxe.json
+│           │   │   │   ├── creeper_repellent.json
+│           │   │   │   ├── elarion_boots.json
+│           │   │   │   ├── elarion_chestplate.json
+│           │   │   │   ├── elarion_helmet.json
+│           │   │   │   ├── elarion_leggings.json
+│           │   │   │   ├── enchanted_clock.json
+│           │   │   │   ├── excavator.json
+│           │   │   │   ├── immovable_enchantment.json
+│           │   │   │   ├── infinite_lava_bucket.json
+│           │   │   │   ├── infinite_water_bucket.json
+│           │   │   │   ├── invisibility_cloak.json
+│           │   │   │   ├── keep_inventory_totem.json
+│           │   │   │   ├── levitation_boots.json
+│           │   │   │   ├── lightning_striker.json
+│           │   │   │   ├── long_reach_axe.json
+│           │   │   │   ├── magic_mirror.json
+│           │   │   │   ├── mega_torch.json
+│           │   │   │   ├── meskar_boots.json
+│           │   │   │   ├── meskar_chestplate.json
+│           │   │   │   ├── meskar_helmet.json
+│           │   │   │   ├── meskar_leggings.json
+│           │   │   │   ├── music_disc_of_love.json
+│           │   │   │   ├── night_vision_crown.json
+│           │   │   │   ├── nox_chestplate.json
+│           │   │   │   ├── nox_helmet.json
+│           │   │   │   ├── nox_leggings.json
+│           │   │   │   ├── pacifist_boots.json
+│           │   │   │   ├── pacifist_chestplate.json
+│           │   │   │   ├── pacifist_helmet.json
+│           │   │   │   ├── pacifist_leggings.json
+│           │   │   │   ├── player_leash.json
+│           │   │   │   ├── player_size_changer.json
+│           │   │   │   └── rain_curse_helmet.json
+│           │   │   ├── lang
+│           │   │   │   └── en_us.json
+│           │   │   ├── models
+│           │   │   │   ├── block
+│           │   │   │   │   └── mega_torch.json
+│           │   │   │   └── item
+│           │   │   │       ├── bedrock_pickaxe.json
+│           │   │   │       ├── creeper_repellent.json
+│           │   │   │       ├── elarion_boots.json
+│           │   │   │       ├── elarion_chestplate.json
+│           │   │   │       ├── elarion_helmet.json
+│           │   │   │       ├── elarion_leggings.json
+│           │   │   │       ├── enchanted_clock.json
+│           │   │   │       ├── excavator.json
+│           │   │   │       ├── immovable_enchantment.json
+│           │   │   │       ├── infinite_lava_bucket.json
+│           │   │   │       ├── infinite_water_bucket.json
+│           │   │   │       ├── invisibility_cloak.json
+│           │   │   │       ├── keep_inventory_totem.json
+│           │   │   │       ├── levitation_boots.json
+│           │   │   │       ├── lightning_striker.json
+│           │   │   │       ├── long_reach_axe.json
+│           │   │   │       ├── magic_mirror.json
+│           │   │   │       ├── mega_torch.json
+│           │   │   │       ├── meskar_boots.json
+│           │   │   │       ├── meskar_chestplate.json
+│           │   │   │       ├── meskar_helmet.json
+│           │   │   │       ├── meskar_leggings.json
+│           │   │   │       ├── music_disc_of_love.json
+│           │   │   │       ├── night_vision_crown.json
+│           │   │   │       ├── nox_chestplate.json
+│           │   │   │       ├── nox_helmet.json
+│           │   │   │       ├── nox_leggings.json
+│           │   │   │       ├── pacifist_boots.json
+│           │   │   │       ├── pacifist_chestplate.json
+│           │   │   │       ├── pacifist_helmet.json
+│           │   │   │       ├── pacifist_leggings.json
+│           │   │   │       ├── player_leash.json
+│           │   │   │       ├── player_size_changer.json
+│           │   │   │       └── rain_curse_helmet.json
+│           │   │   └── textures
+│           │   │       ├── item
+│           │   │       │   ├── bedrock_pickaxe.png
+│           │   │       │   ├── creeper_repellent.png
+│           │   │       │   ├── enchanted_clock.png
+│           │   │       │   ├── excavator.png
+│           │   │       │   ├── infinite_lava_bucket.png
+│           │   │       │   ├── infinite_water_bucket.png
+│           │   │       │   ├── lightning_striker.png
+│           │   │       │   ├── long_reach_axe.png
+│           │   │       │   ├── magic_mirror.png
+│           │   │       │   ├── mega_torch.png
+│           │   │       │   ├── meskar_boots.png
+│           │   │       │   ├── meskar_chestplate.png
+│           │   │       │   ├── meskar_helmet.png
+│           │   │       │   ├── meskar_leggings.png
+│           │   │       │   ├── player_leash.png
+│           │   │       │   └── player_size_changer.png
+│           │   │       └── models
+│           │   │           └── armor
+│           │   │               ├── meskar_layer_1.png
+│           │   │               └── meskar_layer_2.png
+│           │   └── modid
+│           │       └── icon.png
+│           ├── customitems.mixins.json
+│           ├── data
+│           │   ├── customitems
+│           │   │   └── equipment
+│           │   │       └── meskar.json
+│           │   └── minecraft
+│           │       └── tags
+│           │           └── item
+│           │               ├── pickaxes.json
+│           │               └── shovels.json
+│           └── fabric.mod.json
+├── Task
+└── tree.txt
+
+166 directories, 918 files
