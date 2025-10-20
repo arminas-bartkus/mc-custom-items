@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "customitems:item/infinite_lava_bucket"
+  }
+}

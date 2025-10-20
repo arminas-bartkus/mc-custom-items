@@ -1,6 +1,6 @@
 {
-  "model": {
-    "type": "minecraft:model",
-    "model": "customitems:item/mega_torch"
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "customitems:item/mega_torch"
   }
 }

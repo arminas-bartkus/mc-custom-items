@@ -1,6 +1,6 @@
 {
-  "model": {
-    "type": "minecraft:model",
-    "model": "customitems:item/bedrock_pickaxe"
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "customitems:item/bedrock_pickaxe"
   }
 }

@@ -1,6 +1,6 @@
 {
-  "model": {
-    "type": "minecraft:model",
-    "model": "customitems:item/immovable_enchantment"
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "customitems:item/immovable_enchantment"
   }
 }

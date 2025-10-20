@@ -1,6 +1,6 @@
 {
-  "model": {
-    "type": "minecraft:model",
-    "model": "customitems:item/lightning_striker"
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "customitems:item/lightning_striker"
   }
 }

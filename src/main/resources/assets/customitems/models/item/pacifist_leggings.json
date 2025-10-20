@@ -1,6 +1,6 @@
 {
-  "model": {
-    "type": "minecraft:model",
-    "model": "customitems:item/pacifist_leggings"
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "customitems:item/pacifist_leggings"
   }
 }

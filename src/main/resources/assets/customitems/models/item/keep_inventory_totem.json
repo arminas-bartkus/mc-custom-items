@@ -1,6 +1,6 @@
 {
-  "model": {
-    "type": "minecraft:model",
-    "model": "customitems:item/keep_inventory_totem"
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "customitems:item/keep_inventory_totem"
   }
 }

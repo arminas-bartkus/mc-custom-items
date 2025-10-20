@@ -1,6 +1,6 @@
 {
-  "model": {
-    "type": "minecraft:model",
-    "model": "customitems:item/elarion_boots"
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "customitems:item/elarion_boots"
   }
 }

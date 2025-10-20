@@ -1,6 +1,6 @@
 {
-  "model": {
-    "type": "minecraft:model",
-    "model": "customitems:item/player_leash"
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "customitems:item/player_leash"
   }
 }
