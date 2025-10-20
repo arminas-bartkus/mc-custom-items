@@ -1,0 +1,15 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "customitems:nox"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "customitems:nox"
+      }
+    ]
+  }
+}
+

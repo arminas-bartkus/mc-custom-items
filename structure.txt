@@ -1,0 +1,146 @@
+src/main/resources/assets/customitems
+├── blockstates
+│   └── mega_torch.json
+├── equipment
+│   ├── elarion.json
+│   ├── guidite.json
+│   ├── meskar.json
+│   ├── nox.json
+│   └── pacifist.json
+├── items
+│   ├── bedrock_pickaxe.json
+│   ├── creeper_repellent.json
+│   ├── elarion_boots.json
+│   ├── elarion_chestplate.json
+│   ├── elarion_helmet.json
+│   ├── elarion_leggings.json
+│   ├── enchanted_clock.json
+│   ├── excavator.json
+│   ├── guidite_boots.json
+│   ├── guidite_chestplate.json
+│   ├── guidite_helmet.json
+│   ├── guidite_leggings.json
+│   ├── immovable_enchantment.json
+│   ├── infinite_lava_bucket.json
+│   ├── infinite_water_bucket.json
+│   ├── invisibility_cloak.json
+│   ├── keep_inventory_totem.json
+│   ├── levitation_boots.json
+│   ├── lightning_striker.json
+│   ├── long_reach_axe.json
+│   ├── magic_mirror.json
+│   ├── mega_torch.json
+│   ├── meskar_boots.json
+│   ├── meskar_chestplate.json
+│   ├── meskar_helmet.json
+│   ├── meskar_leggings.json
+│   ├── music_disc_of_love.json
+│   ├── night_vision_crown.json
+│   ├── nox_chestplate.json
+│   ├── nox_helmet.json
+│   ├── nox_leggings.json
+│   ├── pacifist_boots.json
+│   ├── pacifist_chestplate.json
+│   ├── pacifist_helmet.json
+│   ├── pacifist_leggings.json
+│   ├── player_leash.json
+│   ├── player_size_changer.json
+│   └── rain_curse_helmet.json
+├── lang
+│   └── en_us.json
+├── models
+│   ├── block
+│   │   └── mega_torch.json
+│   └── item
+│       ├── bedrock_pickaxe.json
+│       ├── creeper_repellent.json
+│       ├── elarion_boots.json
+│       ├── elarion_chestplate.json
+│       ├── elarion_helmet.json
+│       ├── elarion_leggings.json
+│       ├── enchanted_clock.json
+│       ├── excavator.json
+│       ├── guidite_boots.json
+│       ├── guidite_chestplate.json
+│       ├── guidite_helmet.json
+│       ├── guidite_leggings.json
+│       ├── immovable_enchantment.json
+│       ├── infinite_lava_bucket.json
+│       ├── infinite_water_bucket.json
+│       ├── invisibility_cloak.json
+│       ├── keep_inventory_totem.json
+│       ├── levitation_boots.json
+│       ├── lightning_striker.json
+│       ├── long_reach_axe.json
+│       ├── magic_mirror.json
+│       ├── mega_torch.json
+│       ├── meskar_boots.json
+│       ├── meskar_chestplate.json
+│       ├── meskar_helmet.json
+│       ├── meskar_leggings.json
+│       ├── music_disc_of_love.json
+│       ├── night_vision_crown.json
+│       ├── nox_chestplate.json
+│       ├── nox_helmet.json
+│       ├── nox_leggings.json
+│       ├── pacifist_boots.json
+│       ├── pacifist_chestplate.json
+│       ├── pacifist_helmet.json
+│       ├── pacifist_leggings.json
+│       ├── player_leash.json
+│       ├── player_size_changer.json
+│       └── rain_curse_helmet.json
+└── textures
+    ├── entity
+    │   └── equipment
+    │       ├── humanoid
+    │       │   ├── elarion.png
+    │       │   ├── guidite.png
+    │       │   ├── meskar.png
+    │       │   ├── nox.png
+    │       │   └── pacifist.png
+    │       └── humanoid_leggings
+    │           ├── elarion.png
+    │           ├── guidite.png
+    │           ├── meskar.png
+    │           ├── nox.png
+    │           └── pacifist.png
+    └── item
+        ├── bedrock_pickaxe.png
+        ├── creeper_repellent.png
+        ├── elarion_boots.png
+        ├── elarion_chestplate.png
+        ├── elarion_helmet.png
+        ├── elarion_leggings.png
+        ├── enchanted_clock.png
+        ├── excavator.png
+        ├── goldnetherite_boots.png
+        ├── goldnetherite_chestplate.png
+        ├── goldnetherite_helmet.png
+        ├── goldnetherite_leggings.png
+        ├── guidite_boots.png
+        ├── guidite_chestplate.png
+        ├── guidite_helmet.png
+        ├── guidite_leggings.png
+        ├── infinite_lava_bucket.png
+        ├── infinite_water_bucket.png
+        ├── lightning_striker.png
+        ├── long_reach_axe.png
+        ├── magic_mirror.png
+        ├── mega_torch.png
+        ├── meskar_boots.png
+        ├── meskar_chestplate.png
+        ├── meskar_helmet.png
+        ├── meskar_leggings.png
+        ├── nox_boots.png
+        ├── nox_chestplate.png
+        ├── nox_helmet.png
+        ├── nox_leggings.png
+        ├── pacifist_boots.png
+        ├── pacifist_chestplate.png
+        ├── pacifist_helmet.png
+        ├── pacifist_leggings.png
+        ├── player_leash.png
+        └── player_size_changer.png
+
+14 directories, 130 files

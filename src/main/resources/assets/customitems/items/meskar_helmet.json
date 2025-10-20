@@ -1,6 +1,6 @@
 {
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "customitems:item/meskar_helmet"
+  "model": {
+    "type": "minecraft:model",
+    "model": "customitems:item/meskar_helmet"
   }
 }

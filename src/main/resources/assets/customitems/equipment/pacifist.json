@@ -1,0 +1,15 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "customitems:pacifist"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "customitems:pacifist"
+      }
+    ]
+  }
+}
+
