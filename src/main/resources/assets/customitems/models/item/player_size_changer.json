@@ -1,6 +1,6 @@
 {
-  "parent": "minecraft:item/handheld",
-  "textures": {
-    "layer0": "customitems:item/player_size_changer"
+  "model": {
+    "type": "minecraft:model",
+    "model": "customitems:item/player_size_changer"
   }
 }

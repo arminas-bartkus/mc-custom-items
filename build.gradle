@@ -58,9 +58,4 @@ jar {
 	from("LICENSE") {
 		rename { "${it}_${base.archivesName.get()}"}
 	}
-	from("src/main/resources") {
-		include "assets/**"
-		include "data/**"
-	}
-	duplicatesStrategy = DuplicatesStrategy.EXCLUDE
 }

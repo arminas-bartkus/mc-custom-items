@@ -11,6 +11,7 @@ import com.arminas.customitems.items.CreeperRepellentItem;
 import com.arminas.customitems.items.ElarionArmorItem;
 import com.arminas.customitems.items.EnchantedClockItem;
 import com.arminas.customitems.items.ExcavatorItem;
+import com.arminas.customitems.items.GuiditeArmorMaterial;
 import com.arminas.customitems.items.ImmovableEnchantmentItem;
 import com.arminas.customitems.items.InfiniteBucketItem;
 import com.arminas.customitems.items.InvisibilityCloakItem;
@@ -20,6 +21,7 @@ import com.arminas.customitems.items.LightningStrikerItem;
 import com.arminas.customitems.items.LongReachAxeItem;
 import com.arminas.customitems.items.MagicMirrorItem;
 import com.arminas.customitems.items.MeskarArmorItem;
+import com.arminas.customitems.items.MeskarArmorTickHandler;
 import com.arminas.customitems.items.MusicDiscOfLoveItem;
 import com.arminas.customitems.items.NightVisionCrownItem;
 import com.arminas.customitems.items.NoxArmorItem;
@@ -43,6 +45,8 @@ import net.minecraft.fluid.Fluids;
 import net.minecraft.item.BlockItem;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemGroups;
+import net.minecraft.item.equipment.EquipmentAssetKeys;
+import net.minecraft.item.equipment.EquipmentType;
 import net.minecraft.registry.Registries;
 import net.minecraft.registry.Registry;
 import net.minecraft.registry.RegistryKey;
@@ -53,26 +57,6 @@ import net.minecraft.sound.SoundEvents;
 import net.minecraft.text.Text;
 import net.minecraft.util.Formatting;
 import net.minecraft.util.Identifier;
-
-import net.minecraft.component.type.EquippableComponent;
-import net.minecraft.item.equipment.EquipmentType;
-import net.minecraft.entity.EquipmentSlot;
-import com.arminas.customitems.items.MeskarArmorItem;
-import com.arminas.customitems.items.MeskarArmorTickHandler;
-import net.minecraft.component.type.EquippableComponent;
-import net.minecraft.item.equipment.EquipmentType;
-import net.minecraft.entity.EquipmentSlot;
-import net.minecraft.item.equipment.EquipmentAsset;
-import net.minecraft.registry.RegistryKey;
-import net.minecraft.registry.RegistryKeys;
-import com.arminas.customitems.items.MeskarArmorItem;
-import com.arminas.customitems.items.MeskarArmorTickHandler;
-import net.minecraft.component.type.EquippableComponent;
-import net.minecraft.item.equipment.EquipmentType;
-import net.minecraft.item.equipment.EquipmentAssetKeys;
-import net.minecraft.entity.EquipmentSlot;
-
-
 
 public class CustomItemsMod implements ModInitializer {
     public static final String MOD_ID = "customitems";
@@ -123,100 +107,101 @@ public class CustomItemsMod implements ModInitializer {
     public static Item ELARION_LEGGINGS;
     public static Item ELARION_BOOTS;
 
+    // Guidite Set (NEW - Following Fabric Tutorial)
+    public static Item GUIDITE_HELMET;
+    public static Item GUIDITE_CHESTPLATE;
+    public static Item GUIDITE_LEGGINGS;
+    public static Item GUIDITE_BOOTS;
+
     @Override
-public void onInitialize() {
-    // Register Meskar Armor pieces with lore
+    public void onInitialize() {
+        
+        MeskarArmorTickHandler.register();
 
-MeskarArmorTickHandler.register();
+        // Register Meskar Armor pieces
+        MESKAR_HELMET = Registry.register(
+            Registries.ITEM,
+            Identifier.of(MOD_ID, "meskar_helmet"),
+            new MeskarArmorItem(
+                new Item.Settings()
+                    .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "meskar_helmet")))
+                    .maxDamage(407)
+                    .component(DataComponentTypes.EQUIPPABLE, EquippableComponent.builder(EquipmentSlot.HEAD)
+                        .equipSound(SoundEvents.ITEM_ARMOR_EQUIP_NETHERITE)
+                        .model(RegistryKey.of(EquipmentAssetKeys.REGISTRY_KEY, Identifier.ofVanilla("netherite")))
+                        .build())
+                    .component(DataComponentTypes.MAX_DAMAGE, 407)
+                    .component(DataComponentTypes.LORE, new LoreComponent(List.of(
+                        Text.literal("Full Set Bonus:").formatted(Formatting.GOLD),
+                        Text.literal("• Strength I (Self)").formatted(Formatting.GREEN),
+                        Text.literal("• Weakness I to nearby players").formatted(Formatting.RED)
+                    ))),
+                EquipmentType.HELMET
+            )
+        );
 
-// Register Meskar Armor pieces with lore and equippable components
-MeskarArmorTickHandler.register();
+        MESKAR_CHESTPLATE = Registry.register(
+            Registries.ITEM,
+            Identifier.of(MOD_ID, "meskar_chestplate"),
+            new MeskarArmorItem(
+                new Item.Settings()
+                    .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "meskar_chestplate")))
+                    .maxDamage(592)
+                    .component(DataComponentTypes.EQUIPPABLE, EquippableComponent.builder(EquipmentSlot.CHEST)
+                        .equipSound(SoundEvents.ITEM_ARMOR_EQUIP_NETHERITE)
+                        .model(RegistryKey.of(EquipmentAssetKeys.REGISTRY_KEY, Identifier.ofVanilla("netherite")))
+                        .build())
+                    .component(DataComponentTypes.MAX_DAMAGE, 592)
+                    .component(DataComponentTypes.LORE, new LoreComponent(List.of(
+                        Text.literal("Full Set Bonus:").formatted(Formatting.GOLD),
+                        Text.literal("• Strength I (Self)").formatted(Formatting.GREEN),
+                        Text.literal("• Weakness I to nearby players").formatted(Formatting.RED)
+                    ))),
+                EquipmentType.CHESTPLATE
+            )
+        );
 
-// Register Meskar Armor pieces with lore and equippable components
-MESKAR_HELMET = Registry.register(
-    Registries.ITEM,
-    Identifier.of(MOD_ID, "meskar_helmet"),
-    new MeskarArmorItem(
-        new Item.Settings()
-            .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "meskar_helmet")))
-            .maxDamage(407)
-            .component(DataComponentTypes.EQUIPPABLE, EquippableComponent.builder(EquipmentSlot.HEAD)
-                .equipSound(SoundEvents.ITEM_ARMOR_EQUIP_NETHERITE)
-                .model(RegistryKey.of(EquipmentAssetKeys.REGISTRY_KEY, Identifier.ofVanilla("netherite")))
-                .build())
-            .component(DataComponentTypes.MAX_DAMAGE, 407)
-            .component(DataComponentTypes.LORE, new LoreComponent(List.of(
-                Text.literal("Full Set Bonus:").formatted(Formatting.GOLD),
-                Text.literal("• Strength I (Self)").formatted(Formatting.GREEN),
-                Text.literal("• Weakness I to nearby players").formatted(Formatting.RED)
-            ))),
-        EquipmentType.HELMET
-    )
-);
+        MESKAR_LEGGINGS = Registry.register(
+            Registries.ITEM,
+            Identifier.of(MOD_ID, "meskar_leggings"),
+            new MeskarArmorItem(
+                new Item.Settings()
+                    .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "meskar_leggings")))
+                    .maxDamage(555)
+                    .component(DataComponentTypes.EQUIPPABLE, EquippableComponent.builder(EquipmentSlot.LEGS)
+                        .equipSound(SoundEvents.ITEM_ARMOR_EQUIP_NETHERITE)
+                        .model(RegistryKey.of(EquipmentAssetKeys.REGISTRY_KEY, Identifier.ofVanilla("netherite")))
+                        .build())
+                    .component(DataComponentTypes.MAX_DAMAGE, 555)
+                    .component(DataComponentTypes.LORE, new LoreComponent(List.of(
+                        Text.literal("Full Set Bonus:").formatted(Formatting.GOLD),
+                        Text.literal("• Strength I (Self)").formatted(Formatting.GREEN),
+                        Text.literal("• Weakness I to nearby players").formatted(Formatting.RED)
+                    ))),
+                EquipmentType.LEGGINGS
+            )
+        );
 
-MESKAR_CHESTPLATE = Registry.register(
-    Registries.ITEM,
-    Identifier.of(MOD_ID, "meskar_chestplate"),
-    new MeskarArmorItem(
-        new Item.Settings()
-            .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "meskar_chestplate")))
-            .maxDamage(592)
-            .component(DataComponentTypes.EQUIPPABLE, EquippableComponent.builder(EquipmentSlot.CHEST)
-                .equipSound(SoundEvents.ITEM_ARMOR_EQUIP_NETHERITE)
-                .model(RegistryKey.of(EquipmentAssetKeys.REGISTRY_KEY, Identifier.ofVanilla("netherite")))
-                .build())
-            .component(DataComponentTypes.MAX_DAMAGE, 592)
-            .component(DataComponentTypes.LORE, new LoreComponent(List.of(
-                Text.literal("Full Set Bonus:").formatted(Formatting.GOLD),
-                Text.literal("• Strength I (Self)").formatted(Formatting.GREEN),
-                Text.literal("• Weakness I to nearby players").formatted(Formatting.RED)
-            ))),
-        EquipmentType.CHESTPLATE
-    )
-);
-
-MESKAR_LEGGINGS = Registry.register(
-    Registries.ITEM,
-    Identifier.of(MOD_ID, "meskar_leggings"),
-    new MeskarArmorItem(
-        new Item.Settings()
-            .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "meskar_leggings")))
-            .maxDamage(555)
-            .component(DataComponentTypes.EQUIPPABLE, EquippableComponent.builder(EquipmentSlot.LEGS)
-                .equipSound(SoundEvents.ITEM_ARMOR_EQUIP_NETHERITE)
-                .model(RegistryKey.of(EquipmentAssetKeys.REGISTRY_KEY, Identifier.ofVanilla("netherite")))
-                .build())
-            .component(DataComponentTypes.MAX_DAMAGE, 555)
-            .component(DataComponentTypes.LORE, new LoreComponent(List.of(
-                Text.literal("Full Set Bonus:").formatted(Formatting.GOLD),
-                Text.literal("• Strength I (Self)").formatted(Formatting.GREEN),
-                Text.literal("• Weakness I to nearby players").formatted(Formatting.RED)
-            ))),
-        EquipmentType.LEGGINGS
-    )
-);
-
-MESKAR_BOOTS = Registry.register(
-    Registries.ITEM,
-    Identifier.of(MOD_ID, "meskar_boots"),
-    new MeskarArmorItem(
-        new Item.Settings()
-            .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "meskar_boots")))
-            .maxDamage(481)
-            .component(DataComponentTypes.EQUIPPABLE, EquippableComponent.builder(EquipmentSlot.FEET)
-                .equipSound(SoundEvents.ITEM_ARMOR_EQUIP_NETHERITE)
-                .model(RegistryKey.of(EquipmentAssetKeys.REGISTRY_KEY, Identifier.ofVanilla("netherite")))
-                .build())
-            .component(DataComponentTypes.MAX_DAMAGE, 481)
-            .component(DataComponentTypes.LORE, new LoreComponent(List.of(
-                Text.literal("Full Set Bonus:").formatted(Formatting.GOLD),
-                Text.literal("• Strength I (Self)").formatted(Formatting.GREEN),
-                Text.literal("• Weakness I to nearby players").formatted(Formatting.RED)
-            ))),
-        EquipmentType.BOOTS
-    )
-);
-
+        MESKAR_BOOTS = Registry.register(
+            Registries.ITEM,
+            Identifier.of(MOD_ID, "meskar_boots"),
+            new MeskarArmorItem(
+                new Item.Settings()
+                    .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "meskar_boots")))
+                    .maxDamage(481)
+                    .component(DataComponentTypes.EQUIPPABLE, EquippableComponent.builder(EquipmentSlot.FEET)
+                        .equipSound(SoundEvents.ITEM_ARMOR_EQUIP_NETHERITE)
+                        .model(RegistryKey.of(EquipmentAssetKeys.REGISTRY_KEY, Identifier.ofVanilla("netherite")))
+                        .build())
+                    .component(DataComponentTypes.MAX_DAMAGE, 481)
+                    .component(DataComponentTypes.LORE, new LoreComponent(List.of(
+                        Text.literal("Full Set Bonus:").formatted(Formatting.GOLD),
+                        Text.literal("• Strength I (Self)").formatted(Formatting.GREEN),
+                        Text.literal("• Weakness I to nearby players").formatted(Formatting.RED)
+                    ))),
+                EquipmentType.BOOTS
+            )
+        );
 
         // Register Nox Armor Set
         NOX_HELMET = Registry.register(
@@ -362,6 +347,43 @@ MESKAR_BOOTS = Registry.register(
                 )))
                 .useItemPrefixedTranslationKey()
                 .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "elarion_boots"))))
+        );
+
+        // ========== GUIDITE ARMOR SET (Following Fabric Tutorial) ==========
+        GUIDITE_HELMET = Registry.register(
+            Registries.ITEM,
+            Identifier.of(MOD_ID, "guidite_helmet"),
+            new Item(new Item.Settings()
+                .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "guidite_helmet")))
+                .armor(GuiditeArmorMaterial.INSTANCE, EquipmentType.HELMET)
+                .maxDamage(EquipmentType.HELMET.getMaxDamage(GuiditeArmorMaterial.BASE_DURABILITY)))
+        );
+
+        GUIDITE_CHESTPLATE = Registry.register(
+            Registries.ITEM,
+            Identifier.of(MOD_ID, "guidite_chestplate"),
+            new Item(new Item.Settings()
+                .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "guidite_chestplate")))
+                .armor(GuiditeArmorMaterial.INSTANCE, EquipmentType.CHESTPLATE)
+                .maxDamage(EquipmentType.CHESTPLATE.getMaxDamage(GuiditeArmorMaterial.BASE_DURABILITY)))
+        );
+
+        GUIDITE_LEGGINGS = Registry.register(
+            Registries.ITEM,
+            Identifier.of(MOD_ID, "guidite_leggings"),
+            new Item(new Item.Settings()
+                .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "guidite_leggings")))
+                .armor(GuiditeArmorMaterial.INSTANCE, EquipmentType.LEGGINGS)
+                .maxDamage(EquipmentType.LEGGINGS.getMaxDamage(GuiditeArmorMaterial.BASE_DURABILITY)))
+        );
+
+        GUIDITE_BOOTS = Registry.register(
+            Registries.ITEM,
+            Identifier.of(MOD_ID, "guidite_boots"),
+            new Item(new Item.Settings()
+                .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "guidite_boots")))
+                .armor(GuiditeArmorMaterial.INSTANCE, EquipmentType.BOOTS)
+                .maxDamage(EquipmentType.BOOTS.getMaxDamage(GuiditeArmorMaterial.BASE_DURABILITY)))
         );
 
         // Register Enchanted Clock
@@ -792,9 +814,6 @@ MESKAR_BOOTS = Registry.register(
             }
         });
 
-// After all your item registrations
-
-
         // Add all items to creative inventory
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.TOOLS).register(content -> {
             content.add(ENCHANTED_CLOCK);
@@ -836,13 +855,14 @@ MESKAR_BOOTS = Registry.register(
             content.add(ELARION_CHESTPLATE);
             content.add(ELARION_LEGGINGS);
             content.add(ELARION_BOOTS);
+
+            // Add Guidite armor to creative inventory
+            content.add(GUIDITE_HELMET);
+            content.add(GUIDITE_CHESTPLATE);
+            content.add(GUIDITE_LEGGINGS);
+            content.add(GUIDITE_BOOTS);
         });
 
-
-
-        LOGGER.info("Custom Items Mod Loaded with 37 custom items!");
-
-        
+        LOGGER.info("Custom Items Mod Loaded with 41 custom items!");
     }
-    
 }

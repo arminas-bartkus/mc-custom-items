@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "customitems:meskar"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "customitems:meskar_leggings"
+      }
+    ]
+  }
+}

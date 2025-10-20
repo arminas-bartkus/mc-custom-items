@@ -1,6 +1,6 @@
 {
-  "parent": "minecraft:item/handheld",
-  "textures": {
-    "layer0": "customitems:item/music_disc_of_love"
+  "model": {
+    "type": "minecraft:model",
+    "model": "customitems:item/night_vision_crown"
   }
 }

@@ -1,6 +1,6 @@
 {
-  "parent": "minecraft:item/handheld",
-  "textures": {
-    "layer0": "customitems:item/bedrock_pickaxe"
+  "model": {
+    "type": "minecraft:model",
+    "model": "customitems:item/bedrock_pickaxe"
   }
 }

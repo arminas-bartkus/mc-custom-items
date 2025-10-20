@@ -1,6 +1,6 @@
 {
-  "parent": "minecraft:item/handheld",
-  "textures": {
-    "layer0": "customitems:item/infinite_lava_bucket"
+  "model": {
+    "type": "minecraft:model",
+    "model": "customitems:item/infinite_lava_bucket"
   }
 }

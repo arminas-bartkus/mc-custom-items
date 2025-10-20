@@ -1,6 +1,6 @@
 {
-  "parent": "minecraft:item/handheld",
-  "textures": {
-    "layer0": "customitems:item/elarion_leggings"
+  "model": {
+    "type": "minecraft:model",
+    "model": "customitems:item/elarion_leggings"
   }
 }

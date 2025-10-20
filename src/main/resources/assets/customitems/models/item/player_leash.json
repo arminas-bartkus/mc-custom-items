@@ -1,6 +1,6 @@
 {
-  "parent": "minecraft:item/handheld",
-  "textures": {
-    "layer0": "customitems:item/player_leash"
+  "model": {
+    "type": "minecraft:model",
+    "model": "customitems:item/player_leash"
   }
 }

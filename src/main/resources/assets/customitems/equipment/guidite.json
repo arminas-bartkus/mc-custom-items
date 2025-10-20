@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "customitems:guidite"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "customitems:guidite"
+      }
+    ]
+  }
+}

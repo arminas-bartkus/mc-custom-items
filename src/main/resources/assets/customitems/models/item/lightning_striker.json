@@ -1,6 +1,6 @@
 {
-  "parent": "minecraft:item/handheld",
-  "textures": {
-    "layer0": "customitems:item/lightning_striker"
+  "model": {
+    "type": "minecraft:model",
+    "model": "customitems:item/lightning_striker"
   }
 }

@@ -1,6 +1,6 @@
 {
-  "parent": "minecraft:item/handheld",
-  "textures": {
-    "layer0": "customitems:item/levitation_boots"
+  "model": {
+    "type": "minecraft:model",
+    "model": "customitems:item/levitation_boots"
   }
 }
