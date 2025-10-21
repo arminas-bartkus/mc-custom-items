@@ -1,7 +1,7 @@
 {
-  "variants": {
-    "": {
-      "model": "customitems:block/mega_torch"
-    }
-  }
-}
+     "variants": {
+       "": {
+         "model": "minecraft:block/torch"
+       }
+     }
+   }
