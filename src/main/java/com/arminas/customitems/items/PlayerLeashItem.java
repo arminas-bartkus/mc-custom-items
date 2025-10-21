@@ -129,7 +129,7 @@ public class PlayerLeashItem extends Item {
                 player.teleport((net.minecraft.server.world.ServerWorld) player.getWorld(), 
                     holderPos.x, holderPos.y, holderPos.z, 
                     java.util.Set.of(), player.getYaw(), player.getPitch(), true);
-            } else if (distance > 3.0) {
+            } else if (distance > 5) {
                 // Pull the player towards the holder
                 Vec3d direction = holder.getPos().subtract(player.getPos()).normalize();
                 Vec3d newVelocity = direction.multiply(0.5);

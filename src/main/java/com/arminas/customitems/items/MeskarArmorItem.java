@@ -1,7 +1,5 @@
 package com.arminas.customitems.items;
 
-import net.minecraft.component.DataComponentTypes;
-import net.minecraft.component.type.EquippableComponent;
 import net.minecraft.entity.Entity;
 import net.minecraft.entity.EquipmentSlot;
 import net.minecraft.entity.effect.StatusEffectInstance;
@@ -11,35 +9,23 @@ import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
 import net.minecraft.item.equipment.EquipmentType;
 import net.minecraft.server.world.ServerWorld;
-import net.minecraft.sound.SoundEvents;
 import net.minecraft.util.math.Box;
 
 import java.util.List;
 
+/**
+ * Meskar Armor - Dark/Wither themed combat armor
+ * 
+ * Full Set Bonus:
+ * - Grants Strength I to the wearer
+ * - Applies Weakness I to nearby players (10 block radius)
+ */
 public class MeskarArmorItem extends Item {
     private final EquipmentType equipmentType;
     
     public MeskarArmorItem(Settings settings, EquipmentType equipmentType) {
-        super(settings.component(
-            DataComponentTypes.EQUIPPABLE,
-            EquippableComponent.builder(toEquipmentSlot(equipmentType))
-                .equipSound(SoundEvents.ITEM_ARMOR_EQUIP_NETHERITE)
-                .build()
-        ));
+        super(settings);  // Don't override the equippable component!
         this.equipmentType = equipmentType;
-    }
-    
-    /**
-     * Convert EquipmentType to EquipmentSlot
-     */
-    private static EquipmentSlot toEquipmentSlot(EquipmentType type) {
-        return switch (type) {
-            case HELMET -> EquipmentSlot.HEAD;
-            case CHESTPLATE -> EquipmentSlot.CHEST;
-            case LEGGINGS -> EquipmentSlot.LEGS;
-            case BOOTS -> EquipmentSlot.FEET;
-            default -> EquipmentSlot.CHEST;
-        };
     }
 
     @Override

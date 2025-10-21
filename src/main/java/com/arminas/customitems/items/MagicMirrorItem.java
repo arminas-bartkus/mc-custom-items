@@ -20,7 +20,8 @@ import net.minecraft.world.World;
 import java.util.Set;
 
 public class MagicMirrorItem extends Item {
-    private static final long COOLDOWN_TICKS = 1; // 5 in-game days
+    // Minecraft time: 1 day = 24000 ticks, 5 days = 120000 ticks
+    private static final long COOLDOWN_TICKS = 72000; // 5 in-game days (24000 ticks per day)
     
     public MagicMirrorItem(Settings settings) {
         super(settings);
@@ -72,7 +73,8 @@ public class MagicMirrorItem extends Item {
             if (currentTime - lastUsed < COOLDOWN_TICKS) {
                 long remainingTicks = COOLDOWN_TICKS - (currentTime - lastUsed);
                 long remainingDays = remainingTicks / 24000;
-                player.sendMessage(Text.literal("§cMirror is recharging! " + remainingDays + " days remaining."), true);
+                long remainingHours = (remainingTicks % 24000) / 1000;
+                player.sendMessage(Text.literal("§cMirror is recharging! " + remainingDays + " days, " + remainingHours + " hours remaining."), true);
                 return ActionResult.FAIL;
             }
             
@@ -90,12 +92,15 @@ public class MagicMirrorItem extends Item {
             nbt.putLong("lastUsed", currentTime);
             stack.set(DataComponentTypes.CUSTOM_DATA, NbtComponent.of(nbt));
             
+            player.sendMessage(Text.literal("§d✦ Teleported! Mirror will recharge in 5 days. ✦"), true);
+            
             return ActionResult.SUCCESS;
         }
         
         return ActionResult.PASS;
     }
-     @Override
+    
+    @Override
     public boolean hasGlint(ItemStack stack) {
         return true; // Always show enchantment glint
     }

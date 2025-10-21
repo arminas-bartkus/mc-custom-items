@@ -3,10 +3,6 @@ package com.arminas.customitems.items;
 import net.minecraft.block.Block;
 import net.minecraft.block.BlockState;
 import net.minecraft.block.CropBlock;
-import net.minecraft.component.DataComponentTypes;
-import net.minecraft.component.type.AttributeModifierSlot;
-import net.minecraft.component.type.AttributeModifiersComponent;
-import net.minecraft.component.type.EquippableComponent;
 import net.minecraft.entity.Entity;
 import net.minecraft.entity.EquipmentSlot;
 import net.minecraft.entity.attribute.EntityAttributeModifier;
@@ -15,21 +11,22 @@ import net.minecraft.entity.player.PlayerEntity;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
 import net.minecraft.server.world.ServerWorld;
-import net.minecraft.sound.SoundEvents;
 import net.minecraft.util.Identifier;
 import net.minecraft.util.math.BlockPos;
 
+/**
+ * Elarion Armor - Nature/Life themed armor
+ * 
+ * Full Set Bonus:
+ * - Doubles max health (+20 hearts)
+ * - Grows crops in 20 block radius
+ */
 public class ElarionArmorItem extends Item {
     private final EquipmentSlot slot;
     private static final Identifier HEALTH_MODIFIER_ID = Identifier.of("customitems", "elarion_health");
     
     public ElarionArmorItem(EquipmentSlot slot, Settings settings) {
-        super(settings.component(
-            DataComponentTypes.EQUIPPABLE,
-            EquippableComponent.builder(slot)
-                .equipSound(SoundEvents.ITEM_ARMOR_EQUIP_NETHERITE)
-                .build()
-        ));
+        super(settings);  // Don't override the equippable component!
         this.slot = slot;
     }
 
@@ -107,7 +104,7 @@ public class ElarionArmorItem extends Item {
                boots.getItem() instanceof ElarionArmorItem;
     }
 
-     @Override
+    @Override
     public boolean hasGlint(ItemStack stack) {
         return true; // Always show enchantment glint
     }

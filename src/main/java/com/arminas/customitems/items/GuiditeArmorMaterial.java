@@ -17,7 +17,7 @@ public class GuiditeArmorMaterial {
     
     // Base durability constant - used for calculating max damage of armor pieces
     // For reference: Leather=5, Iron=15, Diamond=33, Netherite=37
-    public static final int BASE_DURABILITY = 15;
+    public static final int BASE_DURABILITY = 0;
     
     // Equipment Asset Registry Key - used to find textures for the armor
     public static final RegistryKey<EquipmentAsset> GUIDITE_ARMOR_MATERIAL_KEY = 
