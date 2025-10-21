@@ -8,11 +8,11 @@ import org.slf4j.LoggerFactory;
 import com.arminas.customitems.blocks.MegaTorchBlock;
 import com.arminas.customitems.items.BedrockPickaxeItem;
 import com.arminas.customitems.items.CreeperRepellentItem;
+import com.arminas.customitems.items.CustomArmorMaterials;
 import com.arminas.customitems.items.ElarionArmorItem;
 import com.arminas.customitems.items.EnchantedClockItem;
 import com.arminas.customitems.items.ExcavatorItem;
 import com.arminas.customitems.items.GuiditeArmorMaterial;
-import com.arminas.customitems.items.CustomArmorMaterials;
 import com.arminas.customitems.items.ImmovableEnchantmentItem;
 import com.arminas.customitems.items.InfiniteBucketItem;
 import com.arminas.customitems.items.InvisibilityCloakItem;
@@ -54,6 +54,7 @@ import net.minecraft.sound.BlockSoundGroup;
 import net.minecraft.text.Text;
 import net.minecraft.util.Formatting;
 import net.minecraft.util.Identifier;
+import net.minecraft.util.Unit;
 
 public class CustomItemsMod implements ModInitializer {
     public static final String MOD_ID = "customitems";
@@ -121,7 +122,7 @@ public class CustomItemsMod implements ModInitializer {
             new Item(new Item.Settings()
                 .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "guidite_helmet")))
                 .armor(GuiditeArmorMaterial.INSTANCE, EquipmentType.HELMET)
-                .maxDamage(EquipmentType.HELMET.getMaxDamage(GuiditeArmorMaterial.BASE_DURABILITY)))
+                .component(DataComponentTypes.UNBREAKABLE, Unit.INSTANCE))
         );
 
         GUIDITE_CHESTPLATE = Registry.register(
@@ -130,7 +131,7 @@ public class CustomItemsMod implements ModInitializer {
             new Item(new Item.Settings()
                 .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "guidite_chestplate")))
                 .armor(GuiditeArmorMaterial.INSTANCE, EquipmentType.CHESTPLATE)
-                .maxDamage(EquipmentType.CHESTPLATE.getMaxDamage(GuiditeArmorMaterial.BASE_DURABILITY)))
+                .component(DataComponentTypes.UNBREAKABLE, Unit.INSTANCE))
         );
 
         GUIDITE_LEGGINGS = Registry.register(
@@ -139,7 +140,7 @@ public class CustomItemsMod implements ModInitializer {
             new Item(new Item.Settings()
                 .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "guidite_leggings")))
                 .armor(GuiditeArmorMaterial.INSTANCE, EquipmentType.LEGGINGS)
-                .maxDamage(EquipmentType.LEGGINGS.getMaxDamage(GuiditeArmorMaterial.BASE_DURABILITY)))
+                .component(DataComponentTypes.UNBREAKABLE, Unit.INSTANCE))
         );
 
         GUIDITE_BOOTS = Registry.register(
@@ -148,7 +149,7 @@ public class CustomItemsMod implements ModInitializer {
             new Item(new Item.Settings()
                 .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "guidite_boots")))
                 .armor(GuiditeArmorMaterial.INSTANCE, EquipmentType.BOOTS)
-                .maxDamage(EquipmentType.BOOTS.getMaxDamage(GuiditeArmorMaterial.BASE_DURABILITY)))
+                .component(DataComponentTypes.UNBREAKABLE, Unit.INSTANCE))
         );
 
 
@@ -161,11 +162,10 @@ MESKAR_HELMET = Registry.register(
         new Item.Settings()
             .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "meskar_helmet")))
             .armor(CustomArmorMaterials.MESKAR, EquipmentType.HELMET)
-            .maxDamage(EquipmentType.HELMET.getMaxDamage(CustomArmorMaterials.MESKAR_BASE_DURABILITY)),
+            .component(DataComponentTypes.UNBREAKABLE, Unit.INSTANCE),
         EquipmentType.HELMET
     )
 );
-
 MESKAR_CHESTPLATE = Registry.register(
     Registries.ITEM,
     Identifier.of(MOD_ID, "meskar_chestplate"),
@@ -173,11 +173,10 @@ MESKAR_CHESTPLATE = Registry.register(
         new Item.Settings()
             .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "meskar_chestplate")))
             .armor(CustomArmorMaterials.MESKAR, EquipmentType.CHESTPLATE)
-            .maxDamage(EquipmentType.CHESTPLATE.getMaxDamage(CustomArmorMaterials.MESKAR_BASE_DURABILITY)),
+            .component(DataComponentTypes.UNBREAKABLE, Unit.INSTANCE),
         EquipmentType.CHESTPLATE
     )
 );
-
 MESKAR_LEGGINGS = Registry.register(
     Registries.ITEM,
     Identifier.of(MOD_ID, "meskar_leggings"),
@@ -185,7 +184,7 @@ MESKAR_LEGGINGS = Registry.register(
         new Item.Settings()
             .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "meskar_leggings")))
             .armor(CustomArmorMaterials.MESKAR, EquipmentType.LEGGINGS)
-            .maxDamage(EquipmentType.LEGGINGS.getMaxDamage(CustomArmorMaterials.MESKAR_BASE_DURABILITY)),
+            .component(DataComponentTypes.UNBREAKABLE, Unit.INSTANCE),
         EquipmentType.LEGGINGS
     )
 );
@@ -197,7 +196,7 @@ MESKAR_BOOTS = Registry.register(
         new Item.Settings()
             .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "meskar_boots")))
             .armor(CustomArmorMaterials.MESKAR, EquipmentType.BOOTS)
-            .maxDamage(EquipmentType.BOOTS.getMaxDamage(CustomArmorMaterials.MESKAR_BASE_DURABILITY)),
+            .component(DataComponentTypes.UNBREAKABLE, Unit.INSTANCE),
         EquipmentType.BOOTS
     )
 );
@@ -212,7 +211,7 @@ ELARION_HELMET = Registry.register(
         new Item.Settings()
             .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "elarion_helmet")))
             .armor(CustomArmorMaterials.ELARION, EquipmentType.HELMET)
-            .maxDamage(EquipmentType.HELMET.getMaxDamage(CustomArmorMaterials.ELARION_BASE_DURABILITY))
+            .component(DataComponentTypes.UNBREAKABLE, Unit.INSTANCE)
     )
 );
 
@@ -224,7 +223,7 @@ ELARION_CHESTPLATE = Registry.register(
         new Item.Settings()
             .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "elarion_chestplate")))
             .armor(CustomArmorMaterials.ELARION, EquipmentType.CHESTPLATE)
-            .maxDamage(EquipmentType.CHESTPLATE.getMaxDamage(CustomArmorMaterials.ELARION_BASE_DURABILITY))
+            .component(DataComponentTypes.UNBREAKABLE, Unit.INSTANCE)
     )
 );
 
@@ -236,7 +235,7 @@ ELARION_LEGGINGS = Registry.register(
         new Item.Settings()
             .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "elarion_leggings")))
             .armor(CustomArmorMaterials.ELARION, EquipmentType.LEGGINGS)
-            .maxDamage(EquipmentType.LEGGINGS.getMaxDamage(CustomArmorMaterials.ELARION_BASE_DURABILITY))
+            .component(DataComponentTypes.UNBREAKABLE, Unit.INSTANCE)
     )
 );
 
@@ -248,7 +247,7 @@ ELARION_BOOTS = Registry.register(
         new Item.Settings()
             .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "elarion_boots")))
             .armor(CustomArmorMaterials.ELARION, EquipmentType.BOOTS)
-            .maxDamage(EquipmentType.BOOTS.getMaxDamage(CustomArmorMaterials.ELARION_BASE_DURABILITY))
+            .component(DataComponentTypes.UNBREAKABLE, Unit.INSTANCE)
     )
 );
 
@@ -262,7 +261,7 @@ NOX_HELMET = Registry.register(
         new Item.Settings()
             .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "nox_helmet")))
             .armor(CustomArmorMaterials.NOX, EquipmentType.HELMET)
-            .maxDamage(EquipmentType.HELMET.getMaxDamage(CustomArmorMaterials.NOX_BASE_DURABILITY))
+            .component(DataComponentTypes.UNBREAKABLE, Unit.INSTANCE)
     )
 );
 
@@ -274,7 +273,7 @@ NOX_CHESTPLATE = Registry.register(
         new Item.Settings()
             .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "nox_chestplate")))
             .armor(CustomArmorMaterials.NOX, EquipmentType.CHESTPLATE)
-            .maxDamage(EquipmentType.CHESTPLATE.getMaxDamage(CustomArmorMaterials.NOX_BASE_DURABILITY))
+            .component(DataComponentTypes.UNBREAKABLE, Unit.INSTANCE)
     )
 );
 
@@ -286,7 +285,7 @@ NOX_LEGGINGS = Registry.register(
         new Item.Settings()
             .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "nox_leggings")))
             .armor(CustomArmorMaterials.NOX, EquipmentType.LEGGINGS)
-            .maxDamage(EquipmentType.LEGGINGS.getMaxDamage(CustomArmorMaterials.NOX_BASE_DURABILITY))
+            .component(DataComponentTypes.UNBREAKABLE, Unit.INSTANCE)
     )
 );
 
@@ -298,7 +297,7 @@ NOX_BOOTS = Registry.register(
         new Item.Settings()
             .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "nox_boots")))
             .armor(CustomArmorMaterials.NOX, EquipmentType.BOOTS)
-            .maxDamage(EquipmentType.BOOTS.getMaxDamage(CustomArmorMaterials.NOX_BASE_DURABILITY))
+            .component(DataComponentTypes.UNBREAKABLE, Unit.INSTANCE)
     )
 );
 
@@ -312,7 +311,7 @@ PACIFIST_HELMET = Registry.register(
         new Item.Settings()
             .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "pacifist_helmet")))
             .armor(CustomArmorMaterials.PACIFIST, EquipmentType.HELMET)
-            .maxDamage(EquipmentType.HELMET.getMaxDamage(CustomArmorMaterials.PACIFIST_BASE_DURABILITY))
+            .component(DataComponentTypes.UNBREAKABLE, Unit.INSTANCE)
     )
 );
 
@@ -324,7 +323,7 @@ PACIFIST_CHESTPLATE = Registry.register(
         new Item.Settings()
             .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "pacifist_chestplate")))
             .armor(CustomArmorMaterials.PACIFIST, EquipmentType.CHESTPLATE)
-            .maxDamage(EquipmentType.CHESTPLATE.getMaxDamage(CustomArmorMaterials.PACIFIST_BASE_DURABILITY))
+            .component(DataComponentTypes.UNBREAKABLE, Unit.INSTANCE)
     )
 );
 
@@ -336,7 +335,7 @@ PACIFIST_LEGGINGS = Registry.register(
         new Item.Settings()
             .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "pacifist_leggings")))
             .armor(CustomArmorMaterials.PACIFIST, EquipmentType.LEGGINGS)
-            .maxDamage(EquipmentType.LEGGINGS.getMaxDamage(CustomArmorMaterials.PACIFIST_BASE_DURABILITY))
+            .component(DataComponentTypes.UNBREAKABLE, Unit.INSTANCE)
     )
 );
 
@@ -348,7 +347,7 @@ PACIFIST_BOOTS = Registry.register(
         new Item.Settings()
             .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "pacifist_boots")))
             .armor(CustomArmorMaterials.PACIFIST, EquipmentType.BOOTS)
-            .maxDamage(EquipmentType.BOOTS.getMaxDamage(CustomArmorMaterials.PACIFIST_BASE_DURABILITY))
+            .component(DataComponentTypes.UNBREAKABLE, Unit.INSTANCE)
     )
 );
         // Register Enchanted Clock
@@ -523,51 +522,41 @@ PACIFIST_BOOTS = Registry.register(
         );
 
         // Register Levitation Boots
-        LEVITATION_BOOTS = Registry.register(
-            Registries.ITEM,
-            Identifier.of(MOD_ID, "levitation_boots"),
-            new LevitationBootsItem(new Item.Settings()
-                .maxCount(1)
-                .component(DataComponentTypes.LORE, new LoreComponent(List.of(
-                    Text.literal(""),
-                    Text.literal("Hold jump to levitate").formatted(Formatting.AQUA),
-                    Text.literal("No fall damage").formatted(Formatting.GREEN),
-                    Text.literal(""),
-                    Text.literal("\"Walk among the clouds.\"").formatted(Formatting.DARK_PURPLE, Formatting.ITALIC)
-                )))
-                .useItemPrefixedTranslationKey()
-                .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "levitation_boots"))))
-        );
+        // Levitation Boots (Boots that give speed, step height, and no fall damage)
+LEVITATION_BOOTS = Registry.register(
+    Registries.ITEM,
+    Identifier.of(MOD_ID, "levitation_boots"),
+    new LevitationBootsItem(
+        new Item.Settings()
+            .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "levitation_boots")))
+            .armor(CustomArmorMaterials.LEVITATION_BOOTS, EquipmentType.BOOTS)  // ← ADD THIS LINE!
+            .component(DataComponentTypes.UNBREAKABLE, Unit.INSTANCE)
+    )
+);
 
-        // Register Night Vision Crown
-        NIGHT_VISION_CROWN = Registry.register(
-            Registries.ITEM,
-            Identifier.of(MOD_ID, "night_vision_crown"),
-            new NightVisionCrownItem(new Item.Settings()
-                .maxCount(1)
-                .component(DataComponentTypes.LORE, new LoreComponent(List.of(
-                    Text.literal(""),
-                    Text.literal("Permanent night vision").formatted(Formatting.YELLOW),
-                    Text.literal("See in the dark").formatted(Formatting.GRAY),
-                    Text.literal(""),
-                    Text.literal("\"The night reveals its secrets.\"").formatted(Formatting.DARK_PURPLE, Formatting.ITALIC)
-                )))
-                .useItemPrefixedTranslationKey()
-                .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "night_vision_crown"))))
-        );
+        // Night Vision Crown (Helmet that grants night vision)
+NIGHT_VISION_CROWN = Registry.register(
+    Registries.ITEM,
+    Identifier.of(MOD_ID, "night_vision_crown"),
+    new NightVisionCrownItem(
+        new Item.Settings()
+            .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "night_vision_crown")))
+            .armor(CustomArmorMaterials.NIGHT_VISION_CROWN, EquipmentType.HELMET)
+            .component(DataComponentTypes.UNBREAKABLE, Unit.INSTANCE)
+    )
+);
 
-        // Register Invisibility Cloak
-        INVISIBILITY_CLOAK = Registry.register(
+ INVISIBILITY_CLOAK = Registry.register(
             Registries.ITEM,
             Identifier.of(MOD_ID, "invisibility_cloak"),
             new InvisibilityCloakItem(new Item.Settings()
                 .maxCount(1)
                 .component(DataComponentTypes.LORE, new LoreComponent(List.of(
                     Text.literal(""),
-                    Text.literal("Permanent invisibility").formatted(Formatting.GRAY),
-                    Text.literal("Mobs cannot see you").formatted(Formatting.DARK_GRAY),
+                    Text.literal("Right-click to summon").formatted(Formatting.YELLOW),
+                    Text.literal("lightning bolt").formatted(Formatting.GOLD),
                     Text.literal(""),
-                    Text.literal("\"Now you see me, now you don't.\"").formatted(Formatting.DARK_PURPLE, Formatting.ITALIC)
+                    Text.literal("\"Thunder obeys your command.\"").formatted(Formatting.DARK_PURPLE, Formatting.ITALIC)
                 )))
                 .useItemPrefixedTranslationKey()
                 .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "invisibility_cloak"))))
@@ -590,19 +579,20 @@ PACIFIST_BOOTS = Registry.register(
                 .useItemPrefixedTranslationKey()
                 .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "keep_inventory_totem"))))
         );
-
+        
         // Register Mega Torch Block and Item
-        MEGA_TORCH_BLOCK = Registry.register(
-            Registries.BLOCK,
-            Identifier.of(MOD_ID, "mega_torch"),
-            new MegaTorchBlock(AbstractBlock.Settings.create()
-                .mapColor(MapColor.LIGHT_GRAY)
-                .strength(0.0f)
-                .sounds(BlockSoundGroup.WOOD)
-                .luminance(state -> 15)
-                .nonOpaque()
-                .registryKey(RegistryKey.of(RegistryKeys.BLOCK, Identifier.of(MOD_ID, "mega_torch"))))
-        );
+MEGA_TORCH_BLOCK = Registry.register(
+    Registries.BLOCK,
+    Identifier.of(MOD_ID, "mega_torch"),
+    new MegaTorchBlock(AbstractBlock.Settings.create()
+        .mapColor(MapColor.LIGHT_GRAY)
+        .strength(0.0f)
+        .sounds(BlockSoundGroup.WOOD)
+        .luminance(state -> 15)
+        .nonOpaque()
+        .noCollision()  // ADD THIS LINE - allows walking through like a torch
+        .registryKey(RegistryKey.of(RegistryKeys.BLOCK, Identifier.of(MOD_ID, "mega_torch"))))
+);
 
         MEGA_TORCH = Registry.register(
             Registries.ITEM,
@@ -656,22 +646,16 @@ PACIFIST_BOOTS = Registry.register(
                 .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "lightning_striker"))))
         );
 
-        // Register Rain Curse Helmet
-        RAIN_CURSE_HELMET = Registry.register(
-            Registries.ITEM,
-            Identifier.of(MOD_ID, "rain_curse_helmet"),
-            new RainCurseHelmetItem(new Item.Settings()
-                .maxCount(1)
-                .component(DataComponentTypes.LORE, new LoreComponent(List.of(
-                    Text.literal(""),
-                    Text.literal("Permanent rain follows you").formatted(Formatting.BLUE),
-                    Text.literal("Cursed item").formatted(Formatting.RED, Formatting.BOLD),
-                    Text.literal(""),
-                    Text.literal("\"The storm never ends.\"").formatted(Formatting.DARK_PURPLE, Formatting.ITALIC)
-                )))
-                .useItemPrefixedTranslationKey()
-                .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "rain_curse_helmet"))))
-        );
+      RAIN_CURSE_HELMET = Registry.register(
+    Registries.ITEM,
+    Identifier.of(MOD_ID, "rain_curse_helmet"),
+    new RainCurseHelmetItem(
+        new Item.Settings()
+            .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "rain_curse_helmet")))
+            .armor(CustomArmorMaterials.RAIN_CROWN, EquipmentType.HELMET)
+            .component(DataComponentTypes.UNBREAKABLE, Unit.INSTANCE)
+    )
+);
 
         // Register Creeper Repellent
         CREEPER_REPELLENT = Registry.register(

@@ -1,0 +1,9 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "customitems:night_vision_crown"
+      }
+    ]
+  }
+}

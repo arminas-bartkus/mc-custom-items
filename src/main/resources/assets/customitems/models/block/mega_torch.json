@@ -1,6 +1,6 @@
 {
-  "parent": "minecraft:block/torch",
+  "parent": "minecraft:block/template_torch",
   "textures": {
-    "torch": "customitems:block/mega_torch"
+    "torch": "minecraft:block/torch"
   }
 }

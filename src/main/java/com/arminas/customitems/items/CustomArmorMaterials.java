@@ -20,7 +20,7 @@ import java.util.Map;
  * ELARION ARMOR: Doubles max health and grows crops in 20 block radius
  * NOX ARMOR: Grants Speed II and creative flight in survival mode
  * 
- * All three armor sets have Netherite-level stats.
+ * All armor sets have Netherite-level stats and are unbreakable.
  */
 public class CustomArmorMaterials {
     
@@ -154,5 +154,71 @@ public class CustomArmorMaterials {
         0.1F,
         REPAIRS_PACIFIST_ARMOR,
         PACIFIST_ARMOR_KEY
+    );
+    
+    // ========== SINGLE PIECE ITEMS (For special helmets/boots) ==========
+    // Each needs its own material to properly reference its textures
+    // UPGRADED TO NETHERITE LEVEL STATS
+    
+    public static final int SPECIAL_ITEM_DURABILITY = 37; // Changed from 33 (Diamond) to 37 (Netherite)
+    
+    public static final RegistryKey<EquipmentAsset> RAIN_CROWN_KEY = 
+        RegistryKey.of(
+            EquipmentAssetKeys.REGISTRY_KEY, 
+            Identifier.of("customitems", "rain_curse_helmet")
+        );
+    
+    public static final RegistryKey<EquipmentAsset> NIGHT_VISION_CROWN_KEY = 
+        RegistryKey.of(
+            EquipmentAssetKeys.REGISTRY_KEY, 
+            Identifier.of("customitems", "night_vision_crown")
+        );
+    
+    public static final RegistryKey<EquipmentAsset> LEVITATION_BOOTS_KEY = 
+        RegistryKey.of(
+            EquipmentAssetKeys.REGISTRY_KEY, 
+            Identifier.of("customitems", "levitation_boots")
+        );
+    
+    public static final TagKey<Item> REPAIRS_SPECIAL_ITEMS = 
+        TagKey.of(
+            Registries.ITEM.getKey(), 
+            Identifier.of("customitems", "repairs_special_items")
+        );
+    
+    // Rain Crown Material - NETHERITE STATS
+    public static final ArmorMaterial RAIN_CROWN = new ArmorMaterial(
+        SPECIAL_ITEM_DURABILITY,
+        Map.of(EquipmentType.HELMET, 3),
+        15,
+        SoundEvents.ITEM_ARMOR_EQUIP_NETHERITE,  // Changed from IRON
+        3.0F,  // Changed from 2.0F (Diamond) to 3.0F (Netherite)
+        0.1F,  // Changed from 0.0F to 0.1F (Netherite knockback resistance)
+        REPAIRS_SPECIAL_ITEMS,
+        RAIN_CROWN_KEY
+    );
+    
+    // Night Vision Crown Material - NETHERITE STATS
+    public static final ArmorMaterial NIGHT_VISION_CROWN = new ArmorMaterial(
+        SPECIAL_ITEM_DURABILITY,
+        Map.of(EquipmentType.HELMET, 3),
+        15,
+        SoundEvents.ITEM_ARMOR_EQUIP_NETHERITE,  // Changed from GOLD
+        3.0F,  // Changed from 2.0F (Diamond) to 3.0F (Netherite)
+        0.1F,  // Changed from 0.0F to 0.1F (Netherite knockback resistance)
+        REPAIRS_SPECIAL_ITEMS,
+        NIGHT_VISION_CROWN_KEY
+    );
+    
+    // Levitation Boots Material - NETHERITE STATS
+    public static final ArmorMaterial LEVITATION_BOOTS = new ArmorMaterial(
+        SPECIAL_ITEM_DURABILITY,
+        Map.of(EquipmentType.BOOTS, 3),
+        15,
+        SoundEvents.ITEM_ARMOR_EQUIP_NETHERITE,  // Changed from DIAMOND
+        3.0F,  // Changed from 2.0F (Diamond) to 3.0F (Netherite)
+        0.1F,  // Changed from 0.0F to 0.1F (Netherite knockback resistance)
+        REPAIRS_SPECIAL_ITEMS,
+        LEVITATION_BOOTS_KEY
     );
 }

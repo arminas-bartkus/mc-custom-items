@@ -1,0 +1,9 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "customitems:rain_curse_helmet"
+      }
+    ]
+  }
+}

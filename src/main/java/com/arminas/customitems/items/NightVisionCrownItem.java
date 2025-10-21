@@ -1,7 +1,5 @@
 package com.arminas.customitems.items;
 
-import net.minecraft.component.DataComponentTypes;
-import net.minecraft.component.type.EquippableComponent;
 import net.minecraft.entity.Entity;
 import net.minecraft.entity.EquipmentSlot;
 import net.minecraft.entity.effect.StatusEffectInstance;
@@ -10,17 +8,11 @@ import net.minecraft.entity.player.PlayerEntity;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
 import net.minecraft.server.world.ServerWorld;
-import net.minecraft.sound.SoundEvents;
 
 public class NightVisionCrownItem extends Item {
 
     public NightVisionCrownItem(Settings settings) {
-        super(settings.component(
-            DataComponentTypes.EQUIPPABLE,
-            EquippableComponent.builder(EquipmentSlot.HEAD)
-                .equipSound(SoundEvents.ITEM_ARMOR_EQUIP_GOLD)
-                .build()
-        ));
+        super(settings);  // DON'T override the equippable component!
     }
 
     @Override
@@ -39,8 +31,9 @@ public class NightVisionCrownItem extends Item {
         }
         super.inventoryTick(stack, world, entity, slot);
     }
-     @Override
+    
+    @Override
     public boolean hasGlint(ItemStack stack) {
-        return true; // Always show enchantment glint
+        return true;
     }
 }

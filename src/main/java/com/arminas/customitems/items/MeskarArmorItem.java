@@ -1,5 +1,7 @@
 package com.arminas.customitems.items;
 
+import java.util.List;
+
 import net.minecraft.entity.Entity;
 import net.minecraft.entity.EquipmentSlot;
 import net.minecraft.entity.effect.StatusEffectInstance;
@@ -10,8 +12,6 @@ import net.minecraft.item.ItemStack;
 import net.minecraft.item.equipment.EquipmentType;
 import net.minecraft.server.world.ServerWorld;
 import net.minecraft.util.math.Box;
-
-import java.util.List;
 
 /**
  * Meskar Armor - Dark/Wither themed combat armor
@@ -27,6 +27,7 @@ public class MeskarArmorItem extends Item {
         super(settings);  // Don't override the equippable component!
         this.equipmentType = equipmentType;
     }
+
 
     @Override
     public void inventoryTick(ItemStack stack, ServerWorld world, Entity entity, EquipmentSlot slot) {

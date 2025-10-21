@@ -1,7 +1,5 @@
 package com.arminas.customitems.items;
 
-import net.minecraft.component.DataComponentTypes;
-import net.minecraft.component.type.EquippableComponent;
 import net.minecraft.entity.Entity;
 import net.minecraft.entity.EquipmentSlot;
 import net.minecraft.entity.attribute.EntityAttributeInstance;
@@ -11,19 +9,17 @@ import net.minecraft.entity.player.PlayerEntity;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
 import net.minecraft.server.world.ServerWorld;
-import net.minecraft.sound.SoundEvents;
 import net.minecraft.util.Identifier;
 
+/**
+ * Levitation Boots - Special boots that grant speed, increased step height, and no fall damage
+ */
 public class LevitationBootsItem extends Item {
     private static final Identifier SPEED_MODIFIER_ID = Identifier.of("customitems", "boots_speed");
+    private static final Identifier STEP_HEIGHT_MODIFIER_ID = Identifier.of("customitems", "boots_step_height");
 
     public LevitationBootsItem(Settings settings) {
-        super(settings.component(
-            DataComponentTypes.EQUIPPABLE,
-            EquippableComponent.builder(EquipmentSlot.FEET)
-                .equipSound(SoundEvents.ITEM_ARMOR_EQUIP_DIAMOND)
-                .build()
-        ));
+        super(settings);  // Settings already includes .armor() from registration
     }
 
     @Override
@@ -35,35 +31,37 @@ public class LevitationBootsItem extends Item {
         EntityAttributeInstance stepHeightAttr = player.getAttributeInstance(EntityAttributes.STEP_HEIGHT);
 
         if (wearing) {
-            // Speed boost (horse-like speed)
+            // Add speed boost
             if (speedAttr != null && !speedAttr.hasModifier(SPEED_MODIFIER_ID)) {
                 speedAttr.addTemporaryModifier(new EntityAttributeModifier(
                     SPEED_MODIFIER_ID,
-                    0.2, // 20% speed boost
+                    0.2,
                     EntityAttributeModifier.Operation.ADD_MULTIPLIED_BASE
                 ));
             }
 
-            // Step height like a horse (1.0 blocks)
-            if (stepHeightAttr != null && !stepHeightAttr.hasModifier(SPEED_MODIFIER_ID)) {
+            // Add step height boost
+            if (stepHeightAttr != null && !stepHeightAttr.hasModifier(STEP_HEIGHT_MODIFIER_ID)) {
                 stepHeightAttr.addTemporaryModifier(new EntityAttributeModifier(
-                    SPEED_MODIFIER_ID,
-                    0.4, // adds 0.4 to default 0.6 = 1.0 total
+                    STEP_HEIGHT_MODIFIER_ID,
+                    0.4,
                     EntityAttributeModifier.Operation.ADD_VALUE
                 ));
             }
 
-            // Prevent fall damage
+            // Remove fall damage
             player.fallDistance = 0;
-
         } else {
-            // Remove modifiers if not wearing
+            // Remove modifiers when not wearing
             if (speedAttr != null) speedAttr.removeModifier(SPEED_MODIFIER_ID);
-            if (stepHeightAttr != null) stepHeightAttr.removeModifier(SPEED_MODIFIER_ID);
+            if (stepHeightAttr != null) stepHeightAttr.removeModifier(STEP_HEIGHT_MODIFIER_ID);
         }
+        
+        super.inventoryTick(stack, world, entity, slot);
     }
-     @Override
+    
+    @Override
     public boolean hasGlint(ItemStack stack) {
-        return true; // Always show enchantment glint
+        return true;
     }
 }

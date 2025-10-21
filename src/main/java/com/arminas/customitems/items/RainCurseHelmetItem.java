@@ -24,12 +24,8 @@ public class RainCurseHelmetItem extends Item {
     private static final long ANNOUNCEMENT_COOLDOWN = 12000; // 10 minutes (same as rain duration)
 
     public RainCurseHelmetItem(Settings settings) {
-        super(settings.component(
-            DataComponentTypes.EQUIPPABLE,
-            EquippableComponent.builder(EquipmentSlot.HEAD)
-                .equipSound(SoundEvents.ITEM_ARMOR_EQUIP_IRON)
-                .build()
-        ));
+    super(settings);  // Don't override the equippable component!
+
     }
 
     @Override
