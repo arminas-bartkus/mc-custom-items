@@ -10,7 +10,8 @@
     "LevitationBootsMixin",
     "KeepInventoryTotemMixin",
     "LongReachAxeRestrictionMixin",
-    "MegaTorchSpawnPreventionMixin"
+    "MegaTorchSpawnPreventionMixin",
+    "JukeboxBlockEntityMixin"
   ],
   "client": [],
   "injectors": {

@@ -55,6 +55,8 @@ import net.minecraft.text.Text;
 import net.minecraft.util.Formatting;
 import net.minecraft.util.Identifier;
 import net.minecraft.util.Unit;
+import com.arminas.customitems.network.StopJukeboxSoundPayload;
+
 
 public class CustomItemsMod implements ModInitializer {
     public static final String MOD_ID = "customitems";
@@ -115,6 +117,20 @@ public class CustomItemsMod implements ModInitializer {
     public void onInitialize() {
      
      
+   // NEW (CORRECT):
+Registry.register(
+    Registries.SOUND_EVENT,
+    Identifier.of("customitems", "music_disc.love"),
+    MusicDiscOfLoveItem.MUSIC_DISC_LOVE_SOUND
+);
+        
+        // Register the packet
+        StopJukeboxSoundPayload.register();
+        
+
+
+
+
         // ========== GUIDITE ARMOR SET (Following Fabric Tutorial) ==========
         GUIDITE_HELMET = Registry.register(
             Registries.ITEM,

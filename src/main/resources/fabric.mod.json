@@ -11,6 +11,9 @@
   "entrypoints": {
     "main": [
       "com.arminas.customitems.CustomItemsMod"
+    ],
+    "client": [
+      "com.arminas.customitems.CustomItemsClient"
     ]
   },
   "mixins": [
