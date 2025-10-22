@@ -47,8 +47,9 @@ public class ExcavatorItem extends Item {
 
     @Override
     public float getMiningSpeed(ItemStack stack, BlockState state) {
+        // Netherite tools have 9.0 speed, so let's match or exceed that
         if (state.isIn(BlockTags.PICKAXE_MINEABLE) || state.isIn(BlockTags.SHOVEL_MINEABLE)) {
-            return 8.0f;
+            return 12.0f; // Faster than netherite (9.0)
         }
         return 1.0f;
     }
@@ -74,17 +75,9 @@ public class ExcavatorItem extends Item {
     
     @Override
     public boolean isCorrectForDrops(ItemStack stack, BlockState state) {
-        // Allow mining both pickaxe and shovel blocks, including diamond-level blocks
+        // Allow mining both pickaxe and shovel blocks at netherite level
         if (state.isIn(BlockTags.PICKAXE_MINEABLE) || state.isIn(BlockTags.SHOVEL_MINEABLE)) {
-            // Check if it needs diamond tool - if so, allow it
-            if (state.isIn(BlockTags.NEEDS_DIAMOND_TOOL)) {
-                return true;
-            }
-            // Check if it needs iron tool - if so, allow it
-            if (state.isIn(BlockTags.NEEDS_IRON_TOOL)) {
-                return true;
-            }
-            // For blocks that don't require special tools
+            // Can mine everything including netherite-level blocks
             return true;
         }
         return false;

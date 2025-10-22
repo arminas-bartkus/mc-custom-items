@@ -68,10 +68,10 @@ public class MagicMirrorItem extends Item {
             
             NbtCompound nbt = customData.copyNbt();
             long lastUsed = nbt.getLong("lastUsed").orElse(0L);
-            long currentTime = world.getTime();
+            long currentAge = ((ServerWorld) world).getTimeOfDay(); // Use world age instead of time
             
-            if (currentTime - lastUsed < COOLDOWN_TICKS) {
-                long remainingTicks = COOLDOWN_TICKS - (currentTime - lastUsed);
+            if (currentAge - lastUsed < COOLDOWN_TICKS) {
+                long remainingTicks = COOLDOWN_TICKS - (currentAge - lastUsed);
                 long remainingDays = remainingTicks / 24000;
                 long remainingHours = (remainingTicks % 24000) / 1000;
                 player.sendMessage(Text.literal("§cMirror is recharging! " + remainingDays + " days, " + remainingHours + " hours remaining."), true);
@@ -88,8 +88,8 @@ public class MagicMirrorItem extends Item {
             serverPlayer.teleport((ServerWorld) world, x + 0.5, y, z + 0.5, Set.of(), player.getYaw(), player.getPitch(), false);
             world.playSound(null, new BlockPos(x, y, z), SoundEvents.ITEM_CHORUS_FRUIT_TELEPORT, SoundCategory.PLAYERS, 1.0f, 1.0f);
             
-            // Set cooldown
-            nbt.putLong("lastUsed", currentTime);
+            // Set cooldown using world age
+            nbt.putLong("lastUsed", currentAge);
             stack.set(DataComponentTypes.CUSTOM_DATA, NbtComponent.of(nbt));
             
             player.sendMessage(Text.literal("§d✦ Teleported! Mirror will recharge in 5 days. ✦"), true);

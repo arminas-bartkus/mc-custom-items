@@ -34,7 +34,7 @@ public class LongReachAxeItem extends Item {
                 EntityAttributes.ATTACK_DAMAGE,
                 new EntityAttributeModifier(
                     Identifier.ofVanilla("base_attack_damage"),
-                    6.0,
+                    10.0, // Netherite axe has 10 attack damage
                     EntityAttributeModifier.Operation.ADD_VALUE
                 ),
                 AttributeModifierSlot.MAINHAND
@@ -43,7 +43,7 @@ public class LongReachAxeItem extends Item {
                 EntityAttributes.ATTACK_SPEED,
                 new EntityAttributeModifier(
                     Identifier.ofVanilla("base_attack_speed"),
-                    -3.0,
+                    -3.0, // Netherite axe has -3.0 attack speed
                     EntityAttributeModifier.Operation.ADD_VALUE
                 ),
                 AttributeModifierSlot.MAINHAND
@@ -53,9 +53,9 @@ public class LongReachAxeItem extends Item {
 
     @Override
     public float getMiningSpeed(ItemStack stack, BlockState state) {
-        // Fast for logs and leaves only
+        // Netherite axe speed is 9.0, but you had 15.0 which is faster
         if (state.isIn(BlockTags.LOGS) || state.isIn(BlockTags.LEAVES)) {
-            return 15.0f;
+            return 12.0f; // Faster than netherite (9.0), but not too OP
         }
         return 1.0f;
     }
@@ -68,7 +68,14 @@ public class LongReachAxeItem extends Item {
         }
         return true;
     }
-     @Override
+    
+    @Override
+    public boolean isCorrectForDrops(ItemStack stack, BlockState state) {
+        // Allow proper drops for axe-mineable blocks
+        return state.isIn(BlockTags.AXE_MINEABLE);
+    }
+    
+    @Override
     public boolean hasGlint(ItemStack stack) {
         return true; // Always show enchantment glint
     }

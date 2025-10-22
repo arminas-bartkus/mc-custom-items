@@ -5,6 +5,7 @@ import java.util.List;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
+import net.minecraft.text.Text;
 import com.arminas.customitems.blocks.MegaTorchBlock;
 import com.arminas.customitems.items.BedrockPickaxeItem;
 import com.arminas.customitems.items.CreeperRepellentItem;
@@ -51,7 +52,6 @@ import net.minecraft.registry.RegistryKey;
 import net.minecraft.registry.RegistryKeys;
 import net.minecraft.server.network.ServerPlayerEntity;
 import net.minecraft.sound.BlockSoundGroup;
-import net.minecraft.text.Text;
 import net.minecraft.util.Formatting;
 import net.minecraft.util.Identifier;
 import net.minecraft.util.Unit;
@@ -340,9 +340,21 @@ PACIFIST_CHESTPLATE = Registry.register(
             .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "pacifist_chestplate")))
             .armor(CustomArmorMaterials.PACIFIST, EquipmentType.CHESTPLATE)
             .component(DataComponentTypes.UNBREAKABLE, Unit.INSTANCE)
+            .component(DataComponentTypes.LORE, new LoreComponent(List.of(
+    Text.literal("§k§l!!!§r §6§lLEGENDARY§r §k§l!!!").styled(s -> s.withItalic(false)),
+    Text.empty(),
+    Text.literal("§7Forged in the fires of").styled(s -> s.withItalic(false)),
+    Text.literal("§7the ancient world...").styled(s -> s.withItalic(false)),
+    Text.empty(),
+    Text.literal("§c⚔ Combat Stats ⚔").styled(s -> s.withItalic(false).withBold(true)),
+    Text.literal("§f• §a+100% Defense").styled(s -> s.withItalic(false)),
+    Text.literal("§f• §c-100% Damage Dealt").styled(s -> s.withItalic(false)),
+    Text.empty(),
+    Text.literal("§d✦ Rarity: §5§lMYTHIC").styled(s -> s.withItalic(false))
+
+            )))
     )
 );
-
 PACIFIST_LEGGINGS = Registry.register(
     Registries.ITEM,
     Identifier.of(MOD_ID, "pacifist_leggings"),
@@ -438,7 +450,7 @@ PACIFIST_BOOTS = Registry.register(
             Registries.ITEM,
             Identifier.of(MOD_ID, "excavator"),
             new ExcavatorItem(new Item.Settings()
-                .maxDamage(500)
+                .maxDamage(3000)
                 .component(DataComponentTypes.ATTRIBUTE_MODIFIERS, ExcavatorItem.createAttributeModifiers())
                 .component(DataComponentTypes.LORE, new LoreComponent(List.of(
                     Text.literal(""),
@@ -614,7 +626,7 @@ MEGA_TORCH_BLOCK = Registry.register(
             Registries.ITEM,
             Identifier.of(MOD_ID, "mega_torch"),
             new BlockItem(MEGA_TORCH_BLOCK, new Item.Settings()
-                .maxCount(64)
+                .maxCount(8)
                 .component(DataComponentTypes.LORE, new LoreComponent(List.of(
                     Text.literal(""),
                     Text.literal("Prevents mob spawning").formatted(Formatting.RED),
@@ -632,7 +644,7 @@ MEGA_TORCH_BLOCK = Registry.register(
             Registries.ITEM,
             Identifier.of(MOD_ID, "long_reach_axe"),
             new LongReachAxeItem(new Item.Settings()
-                .maxDamage(500)
+                .maxDamage(3000)
                 .attributeModifiers(LongReachAxeItem.createAttributeModifiers())
                 .component(DataComponentTypes.LORE, new LoreComponent(List.of(
                     Text.literal(""),
