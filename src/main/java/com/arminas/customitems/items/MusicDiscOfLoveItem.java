@@ -10,8 +10,9 @@ import net.minecraft.item.ItemStack;
 import net.minecraft.item.ItemUsageContext;
 import net.minecraft.server.world.ServerWorld;
 import net.minecraft.sound.SoundCategory;
-import net.minecraft.sound.SoundEvents;
+import net.minecraft.sound.SoundEvent;
 import net.minecraft.util.ActionResult;
+import net.minecraft.util.Identifier;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.world.World;
 
@@ -22,6 +23,10 @@ import java.util.Map;
 
 public class MusicDiscOfLoveItem extends Item {
     private static final int BREED_RADIUS = 30;
+    
+    // Your custom sound event - register this in your main mod class
+    public static final SoundEvent MUSIC_DISC_LOVE_SOUND = 
+        SoundEvent.of(Identifier.of("customitems", "music_disc.love"));
     
     public MusicDiscOfLoveItem(Settings settings) {
         super(settings);
@@ -42,7 +47,7 @@ public class MusicDiscOfLoveItem extends Item {
                 ItemStack stack = context.getStack();
                 
                 if (!world.isClient) {
-                    // Insert the disc - in 1.21.8, we need to use the block entity directly
+                    // Insert the disc
                     if (world.getBlockEntity(pos) instanceof JukeboxBlockEntity jukebox) {
                         jukebox.setStack(stack.copy());
                         stack.decrement(1);
@@ -50,9 +55,9 @@ public class MusicDiscOfLoveItem extends Item {
                         // Update the block state
                         world.setBlockState(pos, state.with(JukeboxBlock.HAS_RECORD, true), 3);
                         
-                        // Play the disc sound (using a vanilla disc sound as placeholder)
-                        world.playSound(null, pos, SoundEvents.MUSIC_DISC_CAT.value(), 
-                            SoundCategory.RECORDS, 1.0f, 1.0f);
+                        // Play YOUR custom disc sound
+                        world.playSound(null, pos, MUSIC_DISC_LOVE_SOUND, 
+                            SoundCategory.RECORDS, 4.0f, 1.0f);
                         
                         // Start breeding animals periodically
                         if (world instanceof ServerWorld serverWorld) {
@@ -69,41 +74,42 @@ public class MusicDiscOfLoveItem extends Item {
     }
     
     private void startBreedingEffect(ServerWorld world, BlockPos jukeboxPos) {
-        // Schedule breeding attempts every 60 ticks (3 seconds)
+        // Schedule first breeding attempt after 3 seconds
         scheduleBreedingTick(world, jukeboxPos, 0);
     }
     
     private void scheduleBreedingTick(ServerWorld world, BlockPos jukeboxPos, int tickCount) {
-        // Schedule using the server's tick scheduler (runs after 60 ticks = 3 seconds)
         world.getServer().execute(() -> {
-            // Delay for next execution
             new Thread(() -> {
                 try {
-                    Thread.sleep(3000); // 3 seconds
+                    Thread.sleep(3000); // 3 seconds between breeding attempts
                 } catch (InterruptedException e) {
                     return;
                 }
                 
                 world.getServer().execute(() -> {
-                    // Check if jukebox still has a record
+                    // IMPORTANT: Check if jukebox still has OUR disc
                     BlockState state = world.getBlockState(jukeboxPos);
                     if (!state.isOf(Blocks.JUKEBOX) || !state.get(JukeboxBlock.HAS_RECORD)) {
-                        return; // Stop if music stopped
+                        return; // Stop - music stopped or jukebox removed
                     }
                     
-                    // Verify it's our disc
+                    // Verify it's specifically OUR disc
                     if (world.getBlockEntity(jukeboxPos) instanceof JukeboxBlockEntity jukebox) {
                         ItemStack record = jukebox.getStack();
-                        if (record.getItem() != this) {
-                            return; // Not our disc
+                        if (!(record.getItem() instanceof MusicDiscOfLoveItem)) {
+                            return; // Not our disc - stop breeding
                         }
+                    } else {
+                        return; // No jukebox entity - stop
                     }
                     
-                    // Perform breeding attempt
+                    // Music is still playing - perform breeding
                     breedNearbyAnimals(world, jukeboxPos);
                     
-                    // Schedule next tick if music is still playing (stop after ~3 minutes / 60 attempts)
-                    if (tickCount < 60) {
+                    // Continue breeding while music plays
+                    // Most music discs are ~2-5 minutes, so 100 attempts = ~5 minutes max
+                    if (tickCount < 100) {
                         scheduleBreedingTick(world, jukeboxPos, tickCount + 1);
                     }
                 });
@@ -112,7 +118,7 @@ public class MusicDiscOfLoveItem extends Item {
     }
     
     private void breedNearbyAnimals(ServerWorld world, BlockPos jukeboxPos) {
-        // Find all breedable PASSIVE animals only (not hostile mobs) in radius
+        // Find all breedable animals in radius
         List<AnimalEntity> animals = world.getEntitiesByClass(
             AnimalEntity.class,
             net.minecraft.util.math.Box.of(
@@ -134,7 +140,6 @@ public class MusicDiscOfLoveItem extends Item {
         int totalBred = 0;
         for (List<AnimalEntity> group : animalsByType.values()) {
             if (group.size() >= 2) {
-                // Find pairs that can breed (not already in love)
                 for (int i = 0; i < group.size() - 1; i++) {
                     AnimalEntity animal1 = group.get(i);
                     if (animal1.isInLove()) continue;
@@ -143,19 +148,16 @@ public class MusicDiscOfLoveItem extends Item {
                         AnimalEntity animal2 = group.get(j);
                         if (animal2.isInLove()) continue;
                         
-                        // Found a valid pair - breed them!
-                        // This simulates giving them breeding items
+                        // Breed the pair
                         animal1.lovePlayer(null);
                         animal2.lovePlayer(null);
                         
-                        // Play a pleasant sound
+                        // Hearts effect sound
                         world.playSound(null, animal1.getBlockPos(), 
-                            SoundEvents.ENTITY_EXPERIENCE_ORB_PICKUP, 
+                            net.minecraft.sound.SoundEvents.ENTITY_EXPERIENCE_ORB_PICKUP, 
                             SoundCategory.NEUTRAL, 0.5f, 1.5f);
                         
                         totalBred += 2;
-                        
-                        // Only breed one pair per species per cycle
                         break;
                     }
                     
@@ -164,8 +166,9 @@ public class MusicDiscOfLoveItem extends Item {
             }
         }
     }
-     @Override
+    
+    @Override
     public boolean hasGlint(ItemStack stack) {
-        return true; // Always show enchantment glint
+        return true;
     }
 }

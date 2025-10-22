@@ -1,0 +1,10 @@
+{
+  "music_disc.love": {
+    "sounds": [
+      {
+        "name": "customitems:music_disc/love",
+        "stream": true
+      }
+    ]
+  }
+}
