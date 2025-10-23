@@ -178,7 +178,11 @@ MESKAR_HELMET = Registry.register(
         new Item.Settings()
             .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "meskar_helmet")))
             .armor(CustomArmorMaterials.MESKAR, EquipmentType.HELMET)
-            .component(DataComponentTypes.UNBREAKABLE, Unit.INSTANCE),
+            .component(DataComponentTypes.UNBREAKABLE, Unit.INSTANCE)
+            .component(DataComponentTypes.LORE, new LoreComponent(List.of(
+                Text.literal("Divine protection bestowed upon").styled(s -> s.withColor(0x800080).withItalic(true)),
+                Text.literal("the gods' chosen champions.").styled(s -> s.withColor(0x800080).withItalic(true))
+            ))),
         EquipmentType.HELMET
     )
 );
@@ -189,7 +193,11 @@ MESKAR_CHESTPLATE = Registry.register(
         new Item.Settings()
             .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "meskar_chestplate")))
             .armor(CustomArmorMaterials.MESKAR, EquipmentType.CHESTPLATE)
-            .component(DataComponentTypes.UNBREAKABLE, Unit.INSTANCE),
+            .component(DataComponentTypes.UNBREAKABLE, Unit.INSTANCE)
+            .component(DataComponentTypes.LORE, new LoreComponent(List.of(
+                Text.literal("Divine protection bestowed upon").styled(s -> s.withColor(0x800080).withItalic(true)),
+                Text.literal("the gods' chosen champions.").styled(s -> s.withColor(0x800080).withItalic(true))
+            ))),
         EquipmentType.CHESTPLATE
     )
 );
@@ -200,7 +208,11 @@ MESKAR_LEGGINGS = Registry.register(
         new Item.Settings()
             .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "meskar_leggings")))
             .armor(CustomArmorMaterials.MESKAR, EquipmentType.LEGGINGS)
-            .component(DataComponentTypes.UNBREAKABLE, Unit.INSTANCE),
+            .component(DataComponentTypes.UNBREAKABLE, Unit.INSTANCE)
+            .component(DataComponentTypes.LORE, new LoreComponent(List.of(
+                Text.literal("Divine protection bestowed upon").styled(s -> s.withColor(0x800080).withItalic(true)),
+                Text.literal("the gods' chosen champions.").styled(s -> s.withColor(0x800080).withItalic(true))
+            ))),
         EquipmentType.LEGGINGS
     )
 );
@@ -212,7 +224,11 @@ MESKAR_BOOTS = Registry.register(
         new Item.Settings()
             .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "meskar_boots")))
             .armor(CustomArmorMaterials.MESKAR, EquipmentType.BOOTS)
-            .component(DataComponentTypes.UNBREAKABLE, Unit.INSTANCE),
+            .component(DataComponentTypes.UNBREAKABLE, Unit.INSTANCE)
+            .component(DataComponentTypes.LORE, new LoreComponent(List.of(
+                Text.literal("Divine protection bestowed upon").styled(s -> s.withColor(0x800080).withItalic(true)),
+                Text.literal("the gods' chosen champions.").styled(s -> s.withColor(0x800080).withItalic(true))
+            ))),
         EquipmentType.BOOTS
     )
 );
@@ -228,6 +244,10 @@ ELARION_HELMET = Registry.register(
             .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "elarion_helmet")))
             .armor(CustomArmorMaterials.ELARION, EquipmentType.HELMET)
             .component(DataComponentTypes.UNBREAKABLE, Unit.INSTANCE)
+            .component(DataComponentTypes.LORE, new LoreComponent(List.of(
+                Text.literal("Divine protection bestowed upon").styled(s -> s.withColor(0x800080).withItalic(true)),
+                Text.literal("the gods' chosen champions.").styled(s -> s.withColor(0x800080).withItalic(true))
+            )))
     )
 );
 
@@ -240,6 +260,10 @@ ELARION_CHESTPLATE = Registry.register(
             .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "elarion_chestplate")))
             .armor(CustomArmorMaterials.ELARION, EquipmentType.CHESTPLATE)
             .component(DataComponentTypes.UNBREAKABLE, Unit.INSTANCE)
+            .component(DataComponentTypes.LORE, new LoreComponent(List.of(
+                Text.literal("Divine protection bestowed upon").styled(s -> s.withColor(0x800080).withItalic(true)),
+                Text.literal("the gods' chosen champions.").styled(s -> s.withColor(0x800080).withItalic(true))
+            )))
     )
 );
 
@@ -252,6 +276,10 @@ ELARION_LEGGINGS = Registry.register(
             .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "elarion_leggings")))
             .armor(CustomArmorMaterials.ELARION, EquipmentType.LEGGINGS)
             .component(DataComponentTypes.UNBREAKABLE, Unit.INSTANCE)
+            .component(DataComponentTypes.LORE, new LoreComponent(List.of(
+                Text.literal("Divine protection bestowed upon").styled(s -> s.withColor(0x800080).withItalic(true)),
+                Text.literal("the gods' chosen champions.").styled(s -> s.withColor(0x800080).withItalic(true))
+            )))
     )
 );
 
@@ -264,6 +292,10 @@ ELARION_BOOTS = Registry.register(
             .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "elarion_boots")))
             .armor(CustomArmorMaterials.ELARION, EquipmentType.BOOTS)
             .component(DataComponentTypes.UNBREAKABLE, Unit.INSTANCE)
+            .component(DataComponentTypes.LORE, new LoreComponent(List.of(
+                Text.literal("Divine protection bestowed upon").styled(s -> s.withColor(0x800080).withItalic(true)),
+                Text.literal("the gods' chosen champions.").styled(s -> s.withColor(0x800080).withItalic(true))
+            )))
     )
 );
 
@@ -278,6 +310,10 @@ NOX_HELMET = Registry.register(
             .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "nox_helmet")))
             .armor(CustomArmorMaterials.NOX, EquipmentType.HELMET)
             .component(DataComponentTypes.UNBREAKABLE, Unit.INSTANCE)
+            .component(DataComponentTypes.LORE, new LoreComponent(List.of(
+                Text.literal("Divine protection bestowed upon").styled(s -> s.withColor(0x800080).withItalic(true)),
+                Text.literal("the gods' chosen champions.").styled(s -> s.withColor(0x800080).withItalic(true))
+            )))
     )
 );
 
@@ -290,6 +326,10 @@ NOX_CHESTPLATE = Registry.register(
             .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "nox_chestplate")))
             .armor(CustomArmorMaterials.NOX, EquipmentType.CHESTPLATE)
             .component(DataComponentTypes.UNBREAKABLE, Unit.INSTANCE)
+            .component(DataComponentTypes.LORE, new LoreComponent(List.of(
+                Text.literal("Divine protection bestowed upon").styled(s -> s.withColor(0x800080).withItalic(true)),
+                Text.literal("the gods' chosen champions.").styled(s -> s.withColor(0x800080).withItalic(true))
+            )))
     )
 );
 
@@ -302,6 +342,10 @@ NOX_LEGGINGS = Registry.register(
             .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "nox_leggings")))
             .armor(CustomArmorMaterials.NOX, EquipmentType.LEGGINGS)
             .component(DataComponentTypes.UNBREAKABLE, Unit.INSTANCE)
+            .component(DataComponentTypes.LORE, new LoreComponent(List.of(
+                Text.literal("Divine protection bestowed upon").styled(s -> s.withColor(0x800080).withItalic(true)),
+                Text.literal("the gods' chosen champions.").styled(s -> s.withColor(0x800080).withItalic(true))
+            )))
     )
 );
 
@@ -314,6 +358,10 @@ NOX_BOOTS = Registry.register(
             .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "nox_boots")))
             .armor(CustomArmorMaterials.NOX, EquipmentType.BOOTS)
             .component(DataComponentTypes.UNBREAKABLE, Unit.INSTANCE)
+            .component(DataComponentTypes.LORE, new LoreComponent(List.of(
+                Text.literal("Divine protection bestowed upon").styled(s -> s.withColor(0x800080).withItalic(true)),
+                Text.literal("the gods' chosen champions.").styled(s -> s.withColor(0x800080).withItalic(true))
+            )))
     )
 );
 
@@ -328,6 +376,10 @@ PACIFIST_HELMET = Registry.register(
             .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "pacifist_helmet")))
             .armor(CustomArmorMaterials.PACIFIST, EquipmentType.HELMET)
             .component(DataComponentTypes.UNBREAKABLE, Unit.INSTANCE)
+            .component(DataComponentTypes.LORE, new LoreComponent(List.of(
+                Text.literal("Forged in a forgotten age.").styled(s -> s.withColor(0x800080).withItalic(true)),
+                Text.literal("All creatures instinctively turn away.").styled(s -> s.withColor(0x800080).withItalic(true))
+            )))
     )
 );
 
@@ -341,20 +393,12 @@ PACIFIST_CHESTPLATE = Registry.register(
             .armor(CustomArmorMaterials.PACIFIST, EquipmentType.CHESTPLATE)
             .component(DataComponentTypes.UNBREAKABLE, Unit.INSTANCE)
             .component(DataComponentTypes.LORE, new LoreComponent(List.of(
-    Text.literal("§k§l!!!§r §6§lLEGENDARY§r §k§l!!!").styled(s -> s.withItalic(false)),
-    Text.empty(),
-    Text.literal("§7Forged in the fires of").styled(s -> s.withItalic(false)),
-    Text.literal("§7the ancient world...").styled(s -> s.withItalic(false)),
-    Text.empty(),
-    Text.literal("§c⚔ Combat Stats ⚔").styled(s -> s.withItalic(false).withBold(true)),
-    Text.literal("§f• §a+100% Defense").styled(s -> s.withItalic(false)),
-    Text.literal("§f• §c-100% Damage Dealt").styled(s -> s.withItalic(false)),
-    Text.empty(),
-    Text.literal("§d✦ Rarity: §5§lMYTHIC").styled(s -> s.withItalic(false))
-
+                Text.literal("Forged in a forgotten age.").styled(s -> s.withColor(0x800080).withItalic(true)),
+                Text.literal("All creatures instinctively turn away.").styled(s -> s.withColor(0x800080).withItalic(true))
             )))
     )
 );
+
 PACIFIST_LEGGINGS = Registry.register(
     Registries.ITEM,
     Identifier.of(MOD_ID, "pacifist_leggings"),
@@ -364,6 +408,10 @@ PACIFIST_LEGGINGS = Registry.register(
             .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "pacifist_leggings")))
             .armor(CustomArmorMaterials.PACIFIST, EquipmentType.LEGGINGS)
             .component(DataComponentTypes.UNBREAKABLE, Unit.INSTANCE)
+            .component(DataComponentTypes.LORE, new LoreComponent(List.of(
+                Text.literal("Forged in a forgotten age.").styled(s -> s.withColor(0x800080).withItalic(true)),
+                Text.literal("All creatures instinctively turn away.").styled(s -> s.withColor(0x800080).withItalic(true))
+            )))
     )
 );
 
@@ -376,57 +424,135 @@ PACIFIST_BOOTS = Registry.register(
             .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "pacifist_boots")))
             .armor(CustomArmorMaterials.PACIFIST, EquipmentType.BOOTS)
             .component(DataComponentTypes.UNBREAKABLE, Unit.INSTANCE)
+            .component(DataComponentTypes.LORE, new LoreComponent(List.of(
+                Text.literal("Forged in a forgotten age.").styled(s -> s.withColor(0x800080).withItalic(true)),
+                Text.literal("All creatures instinctively turn away.").styled(s -> s.withColor(0x800080).withItalic(true))
+            )))
     )
 );
         // Register Enchanted Clock
         ENCHANTED_CLOCK = Registry.register(
-            Registries.ITEM,
-            Identifier.of(MOD_ID, "enchanted_clock"),
-            new EnchantedClockItem(new Item.Settings()
-                .maxCount(1)
-                .component(DataComponentTypes.LORE, new LoreComponent(List.of(
-                    Text.literal(""),
-                    Text.literal("Right-click to set time to day").formatted(Formatting.GRAY),
-                    Text.literal(""),
-                    Text.literal("\"Time bends to your will.\"").formatted(Formatting.DARK_PURPLE, Formatting.ITALIC)
-                )))
-                .useItemPrefixedTranslationKey()
-                .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "enchanted_clock"))))
-        );
-
+    Registries.ITEM,
+    Identifier.of(MOD_ID, "enchanted_clock"),
+    new EnchantedClockItem(new Item.Settings()
+        .maxCount(1)
+        .component(DataComponentTypes.LORE, new LoreComponent(List.of(
+            Text.literal("Salvaged from a world in collapse.").styled(s -> s.withColor(0x800080).withItalic(true)),
+            Text.literal("Its power defies the natural order.").styled(s -> s.withColor(0x800080).withItalic(true))
+        )))
+        .useItemPrefixedTranslationKey()
+        .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "enchanted_clock"))))
+);
         // Register Bedrock Pickaxe
-        BEDROCK_PICKAXE = Registry.register(
-            Registries.ITEM,
-            Identifier.of(MOD_ID, "bedrock_pickaxe"),
-            new BedrockPickaxeItem(new Item.Settings()
-                .maxDamage(3)
-                .component(DataComponentTypes.LORE, new LoreComponent(List.of(
-                    Text.literal(""),
-                    Text.literal("Can mine bedrock").formatted(Formatting.RED, Formatting.BOLD),
-                    Text.literal("3 uses only").formatted(Formatting.GRAY),
-                    Text.literal(""),
-                    Text.literal("\"Forged from the unbreakable.\"").formatted(Formatting.DARK_PURPLE, Formatting.ITALIC)
-                )))
-                .useItemPrefixedTranslationKey()
-                .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "bedrock_pickaxe"))))
-        );
+  // Register Bedrock Pickaxe
+BEDROCK_PICKAXE = Registry.register(
+    Registries.ITEM,
+    Identifier.of(MOD_ID, "bedrock_pickaxe"),
+    new BedrockPickaxeItem(new Item.Settings()
+        .maxDamage(3)
+        .component(DataComponentTypes.LORE, new LoreComponent(List.of(
+            Text.literal("Forged by desperate hands to breach the impossible.").styled(s -> s.withColor(0x800080).withItalic(true)),
+            Text.literal("Its edge dulled by layers of the unbreakable.").styled(s -> s.withColor(0x800080).withItalic(true))
+        )))
+        .useItemPrefixedTranslationKey()
+        .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "bedrock_pickaxe"))))
+);
 
         // Register Music Disc of Love
-        MUSIC_DISC_OF_LOVE = Registry.register(
-            Registries.ITEM,
-            Identifier.of(MOD_ID, "music_disc_of_love"),
-            new MusicDiscOfLoveItem(new Item.Settings()
-                .maxCount(1)
-                .component(DataComponentTypes.LORE, new LoreComponent(List.of(
-                    Text.literal(""),
-                    Text.literal("Place in jukebox to breed").formatted(Formatting.LIGHT_PURPLE),
-                    Text.literal("nearby animals automatically").formatted(Formatting.LIGHT_PURPLE),
-                    Text.literal(""),
-                    Text.literal("\"Love is in the air...\"").formatted(Formatting.DARK_PURPLE, Formatting.ITALIC)
-                )))
-                .useItemPrefixedTranslationKey()
-                .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "music_disc_of_love"))))
-        );
+     MUSIC_DISC_OF_LOVE = Registry.register(
+    Registries.ITEM,
+    Identifier.of(MOD_ID, "music_disc_of_love"),
+    new MusicDiscOfLoveItem(new Item.Settings()
+        .maxCount(1)
+        .component(DataComponentTypes.LORE, new LoreComponent(List.of(
+            Text.literal("\"TIFU / My (20F) girlfriend of two years told me the music that I (25M)").styled(s -> s.withColor(0x800080).withItalic(true)),
+            Text.literal("play during sex is weird and a major turn off\"").styled(s -> s.withColor(0x800080).withItalic(true)),
+            Text.literal(""),
+            Text.literal("TIFU: A little back story; when I first started having sex I researched").styled(s -> s.withColor(0x800080).withItalic(true)),
+            Text.literal("into ways to be better as I was a little stiff and pretty much had no idea").styled(s -> s.withColor(0x800080).withItalic(true)),
+            Text.literal("what I was doing. I read online that you can play music and match the").styled(s -> s.withColor(0x800080).withItalic(true)),
+            Text.literal("rhythm in order to put on a better performance.").styled(s -> s.withColor(0x800080).withItalic(true)),
+            Text.literal(""),
+            Text.literal("I searched love making songs and started slowly creating a playlist in which").styled(s -> s.withColor(0x800080).withItalic(true)),
+            Text.literal("I was comfortable matching the rhythm.").styled(s -> s.withColor(0x800080).withItalic(true)),
+            Text.literal(""),
+            Text.literal("There are a few songs to my playlist. However there is one song in particular,").styled(s -> s.withColor(0x800080).withItalic(true)),
+            Text.literal("which actually happens to be my favourite, that my girlfriend hates and says").styled(s -> s.withColor(0x800080).withItalic(true)),
+            Text.literal("turns her off in a major way.").styled(s -> s.withColor(0x800080).withItalic(true)),
+            Text.literal(""),
+            Text.literal("I don't understand why it has taken her two years to tell me she hates that").styled(s -> s.withColor(0x800080).withItalic(true)),
+            Text.literal("song, it's a good love making song with good rhythm. I feel the way I fucked").styled(s -> s.withColor(0x800080).withItalic(true)),
+            Text.literal("up is I could have possibly asked her previously if she likes the playlist or").styled(s -> s.withColor(0x800080).withItalic(true)),
+            Text.literal("any songs she'd like to add/change. But to leave it for two years thinking").styled(s -> s.withColor(0x800080).withItalic(true)),
+            Text.literal("our sex life is great but in her eyes has just been ruined by my music has").styled(s -> s.withColor(0x800080).withItalic(true)),
+            Text.literal("left the whole situation feeling awkward and I'm a bit annoyed.").styled(s -> s.withColor(0x800080).withItalic(true)),
+            Text.literal(""),
+            Text.literal("I pretty much played this tune every single time so the amount of times she").styled(s -> s.withColor(0x800080).withItalic(true)),
+            Text.literal("must have not been enjoying it, when I thought the complete opposite is").styled(s -> s.withColor(0x800080).withItalic(true)),
+            Text.literal("annoying but also embarrassing in ways.").styled(s -> s.withColor(0x800080).withItalic(true)),
+            Text.literal(""),
+            Text.literal("Not to mention my previous partners, however they never complained about").styled(s -> s.withColor(0x800080).withItalic(true)),
+            Text.literal("the song so maybe it's just her?").styled(s -> s.withColor(0x800080).withItalic(true)),
+            Text.literal(""),
+            Text.literal("It's fucked up the relationship tbh because sex feels awkward now. The other").styled(s -> s.withColor(0x800080).withItalic(true)),
+            Text.literal("day we were having sex with no music but I was still thrusting to the tune").styled(s -> s.withColor(0x800080).withItalic(true)),
+            Text.literal("playing in my head. She recognised this and asked me to stop.").styled(s -> s.withColor(0x800080).withItalic(true)),
+            Text.literal(""),
+            Text.literal("I thought this song was perfect and I always thrust along with the tune and").styled(s -> s.withColor(0x800080).withItalic(true)),
+            Text.literal("feel it gives me the perfect rhythm for doing the deed to. I usually bust to").styled(s -> s.withColor(0x800080).withItalic(true)),
+            Text.literal("this song and find it devastating she hates the song.").styled(s -> s.withColor(0x800080).withItalic(true)),
+            Text.literal(""),
+            Text.literal("TL;DR She hates my love making tunes and didn't tell me for over two years").styled(s -> s.withColor(0x800080).withItalic(true)),
+            Text.literal("making sex now awkward.").styled(s -> s.withColor(0x800080).withItalic(true)),
+            Text.literal(""),
+            Text.literal("UPDATE: TIFU - Posting on Reddit about our sex life with CBAT and now our").styled(s -> s.withColor(0x800080).withItalic(true)),
+            Text.literal("relationship has ended").styled(s -> s.withColor(0x800080).withItalic(true)),
+            Text.literal(""),
+            Text.literal("Ok this exploded more than I expected, and has been a bit overwhelming with").styled(s -> s.withColor(0x800080).withItalic(true)),
+            Text.literal("the messages but thought I'd give an update.").styled(s -> s.withColor(0x800080).withItalic(true)),
+            Text.literal(""),
+            Text.literal("The attention hasn't been exactly positive and this hasn't been the best thing").styled(s -> s.withColor(0x800080).withItalic(true)),
+            Text.literal("to happen for my relationship and it's now sadly ended.").styled(s -> s.withColor(0x800080).withItalic(true)),
+            Text.literal(""),
+            Text.literal("I didn't expect it to blow up so much, I should of used an anonymous name").styled(s -> s.withColor(0x800080).withItalic(true)),
+            Text.literal("instead of my real name and our real ages.").styled(s -> s.withColor(0x800080).withItalic(true)),
+            Text.literal(""),
+            Text.literal("There aren't many 25 year old Tyler Life's who are in a relationship with their").styled(s -> s.withColor(0x800080).withItalic(true)),
+            Text.literal("s/o for 2 years who is 20.").styled(s -> s.withColor(0x800080).withItalic(true)),
+            Text.literal(""),
+            Text.literal("Unfortunately her younger sister recognised this and showed her parents who").styled(s -> s.withColor(0x800080).withItalic(true)),
+            Text.literal("wasn't happy at all and made the situation extremely awkward.").styled(s -> s.withColor(0x800080).withItalic(true)),
+            Text.literal(""),
+            Text.literal("What made it more awkward, and cemented the fact that it was me, is that they").styled(s -> s.withColor(0x800080).withItalic(true)),
+            Text.literal("recognised the song. Once at a family dinner we were discussing music tastes").styled(s -> s.withColor(0x800080).withItalic(true)),
+            Text.literal("and my ex girlfriend stated that I have an odd taste in music. Everyone laughed").styled(s -> s.withColor(0x800080).withItalic(true)),
+            Text.literal("and pressed me to play something from my phone of what I like as music, to").styled(s -> s.withColor(0x800080).withItalic(true)),
+            Text.literal("which I then blessed their ears with CBAT.").styled(s -> s.withColor(0x800080).withItalic(true)),
+            Text.literal(""),
+            Text.literal("Her father laughed and said it was terrible, I guess we all have different tastes.").styled(s -> s.withColor(0x800080).withItalic(true)),
+            Text.literal("Although I nodded in agreement at the time, I was thinking in my head that").styled(s -> s.withColor(0x800080).withItalic(true)),
+            Text.literal("this is a great fucking song.").styled(s -> s.withColor(0x800080).withItalic(true)),
+            Text.literal(""),
+            Text.literal("We are over now and I am moving on. I already revealed my face on tiktok,").styled(s -> s.withColor(0x800080).withItalic(true)),
+            Text.literal("but with the amount of hate I originally got I decided to say I didn't have it").styled(s -> s.withColor(0x800080).withItalic(true)),
+            Text.literal("and backtracked.").styled(s -> s.withColor(0x800080).withItalic(true)),
+            Text.literal(""),
+            Text.literal("I don't think the song is that bad and I had no idea she didn't like it until").styled(s -> s.withColor(0x800080).withItalic(true)),
+            Text.literal("recently and as soon as I did I stopped. I didn't force her CBAT, not all can").styled(s -> s.withColor(0x800080).withItalic(true)),
+            Text.literal("handle CBAT, I know it's different.").styled(s -> s.withColor(0x800080).withItalic(true)),
+            Text.literal(""),
+            Text.literal("I know a lot have asked for face reveal and playlist. My playlist I actually").styled(s -> s.withColor(0x800080).withItalic(true)),
+            Text.literal("burned onto a CD and have been using my CD player. But I'll go on YouTube").styled(s -> s.withColor(0x800080).withItalic(true)),
+            Text.literal("and try link all the songs in one playlist and share.").styled(s -> s.withColor(0x800080).withItalic(true)),
+            Text.literal(""),
+            Text.literal("I'll also leave my tiktok and playlist in my bio now, most you probably seen").styled(s -> s.withColor(0x800080).withItalic(true)),
+            Text.literal("me before I backtracked from the hate.").styled(s -> s.withColor(0x800080).withItalic(true)),
+            Text.literal(""),
+            Text.literal("TL;DR Made Reddit post and finished our relationship").styled(s -> s.withColor(0x800080).withItalic(true))
+        )))
+        .useItemPrefixedTranslationKey()
+        .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "music_disc_of_love"))))
+);
 
         // Register Void Hole Item
         VOID_HOLE_ITEM = Registry.register(
@@ -447,122 +573,102 @@ PACIFIST_BOOTS = Registry.register(
 
         // Register Excavator
         EXCAVATOR = Registry.register(
-            Registries.ITEM,
-            Identifier.of(MOD_ID, "excavator"),
-            new ExcavatorItem(new Item.Settings()
-                .maxDamage(3000)
-                .component(DataComponentTypes.ATTRIBUTE_MODIFIERS, ExcavatorItem.createAttributeModifiers())
-                .component(DataComponentTypes.LORE, new LoreComponent(List.of(
-                    Text.literal(""),
-                    Text.literal("Works as pickaxe & shovel").formatted(Formatting.AQUA),
-                    Text.literal("8x mining speed").formatted(Formatting.GREEN),
-                    Text.literal("Built-in Silk Touch").formatted(Formatting.LIGHT_PURPLE),
-                    Text.literal(""),
-                    Text.literal("\"Dig deep, dig fast.\"").formatted(Formatting.DARK_PURPLE, Formatting.ITALIC)
-                )))
-                .useItemPrefixedTranslationKey()
-                .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "excavator"))))
-        );
+    Registries.ITEM,
+    Identifier.of(MOD_ID, "excavator"),
+    new ExcavatorItem(new Item.Settings()
+        .maxDamage(3000)
+        .component(DataComponentTypes.ATTRIBUTE_MODIFIERS, ExcavatorItem.createAttributeModifiers())
+        .component(DataComponentTypes.LORE, new LoreComponent(List.of(
+            Text.literal("PickovelPickovelPickovelPickovelPickovelPickovel").styled(s -> s.withColor(0x800080).withItalic(true)),
+            Text.literal("PickovelPickovelPickovelPickovelPickovelPickovel").styled(s -> s.withColor(0x800080).withItalic(true)),
+            Text.literal("PickovelPickovelPickovelPickovelPickovelPickovel").styled(s -> s.withColor(0x800080).withItalic(true))
+        )))
+        .useItemPrefixedTranslationKey()
+        .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "excavator"))))
+);
 
         // Register Infinite Lava Bucket
         INFINITE_LAVA_BUCKET = Registry.register(
-            Registries.ITEM,
-            Identifier.of(MOD_ID, "infinite_lava_bucket"),
-            new InfiniteBucketItem(Fluids.LAVA, new Item.Settings()
-                .maxCount(1)
-                .component(DataComponentTypes.LORE, new LoreComponent(List.of(
-                    Text.literal(""),
-                    Text.literal("Infinite lava source").formatted(Formatting.GOLD),
-                    Text.literal("Never runs out").formatted(Formatting.YELLOW),
-                    Text.literal(""),
-                    Text.literal("\"Eternal fire contained.\"").formatted(Formatting.DARK_PURPLE, Formatting.ITALIC)
-                )))
-                .useItemPrefixedTranslationKey()
-                .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "infinite_lava_bucket"))))
-        );
+    Registries.ITEM,
+    Identifier.of(MOD_ID, "infinite_lava_bucket"),
+    new InfiniteBucketItem(Fluids.LAVA, new Item.Settings()
+        .maxCount(1)
+        .component(DataComponentTypes.LORE, new LoreComponent(List.of(
+            Text.literal("The bottom fell away long ago, replaced by a window to liquid fire.").styled(s -> s.withColor(0x800080).withItalic(true))
+        )))
+        .useItemPrefixedTranslationKey()
+        .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "infinite_lava_bucket"))))
+);
 
         // Register Infinite Water Bucket
         INFINITE_WATER_BUCKET = Registry.register(
-            Registries.ITEM,
-            Identifier.of(MOD_ID, "infinite_water_bucket"),
-            new InfiniteBucketItem(Fluids.WATER, new Item.Settings()
-                .maxCount(1)
-                .component(DataComponentTypes.LORE, new LoreComponent(List.of(
-                    Text.literal(""),
-                    Text.literal("Infinite water source").formatted(Formatting.AQUA),
-                    Text.literal("Never runs out").formatted(Formatting.BLUE),
-                    Text.literal(""),
-                    Text.literal("\"The ocean in your pocket.\"").formatted(Formatting.DARK_PURPLE, Formatting.ITALIC)
-                )))
-                .useItemPrefixedTranslationKey()
-                .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "infinite_water_bucket"))))
-        );
+    Registries.ITEM,
+    Identifier.of(MOD_ID, "infinite_water_bucket"),
+    new InfiniteBucketItem(Fluids.WATER, new Item.Settings()
+        .maxCount(1)
+        .component(DataComponentTypes.LORE, new LoreComponent(List.of(
+            Text.literal("Connected to every river, every spring, every drop of rain that will ever fall.").styled(s -> s.withColor(0x800080).withItalic(true))
+        )))
+        .useItemPrefixedTranslationKey()
+        .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "infinite_water_bucket"))))
+);
 
         // Register Magic Mirror
-        MAGIC_MIRROR = Registry.register(
-            Registries.ITEM,
-            Identifier.of(MOD_ID, "magic_mirror"),
-            new MagicMirrorItem(new Item.Settings()
-                .maxCount(1)
-                .component(DataComponentTypes.LORE, new LoreComponent(List.of(
-                    Text.literal(""),
-                    Text.literal("Right-click to teleport").formatted(Formatting.LIGHT_PURPLE),
-                    Text.literal("to your spawn point").formatted(Formatting.LIGHT_PURPLE),
-                    Text.literal(""),
-                    Text.literal("\"Home is just a reflection away.\"").formatted(Formatting.DARK_PURPLE, Formatting.ITALIC)
-                )))
-                .useItemPrefixedTranslationKey()
-                .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "magic_mirror"))))
-        );
-
+       MAGIC_MIRROR = Registry.register(
+    Registries.ITEM,
+    Identifier.of(MOD_ID, "magic_mirror"),
+    new MagicMirrorItem(new Item.Settings()
+        .maxCount(1)
+        .component(DataComponentTypes.LORE, new LoreComponent(List.of(
+            Text.literal("It shows you home, wherever that may be.").styled(s -> s.withColor(0x800080).withItalic(true))
+        )))
+        .useItemPrefixedTranslationKey()
+        .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "magic_mirror"))))
+);
         // Register Immovable Enchantment
-        IMMOVABLE_ENCHANTMENT = Registry.register(
-            Registries.ITEM,
-            Identifier.of(MOD_ID, "immovable_enchantment"),
-            new ImmovableEnchantmentItem(new Item.Settings()
-                .maxCount(1)
-                .component(DataComponentTypes.LORE, new LoreComponent(List.of(
-                    Text.literal(""),
-                    Text.literal("Right-click block to lock").formatted(Formatting.GOLD),
-                    Text.literal("Cannot be broken or moved").formatted(Formatting.RED),
-                    Text.literal(""),
-                    Text.literal("\"Unmovable as mountains.\"").formatted(Formatting.DARK_PURPLE, Formatting.ITALIC)
-                )))
-                .useItemPrefixedTranslationKey()
-                .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "immovable_enchantment"))))
-        );
+     IMMOVABLE_ENCHANTMENT = Registry.register(
+    Registries.ITEM,
+    Identifier.of(MOD_ID, "immovable_enchantment"),
+    new ImmovableEnchantmentItem(new Item.Settings()
+        .maxCount(1)
+        .component(DataComponentTypes.LORE, new LoreComponent(List.of(
+            Text.literal("Their final command: You will not move. You will not flee.").styled(s -> s.withColor(0x800080).withItalic(true))
+        )))
+        .useItemPrefixedTranslationKey()
+        .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "immovable_enchantment"))))
+);
 
-        // Register Player Leash
-        PLAYER_LEASH = Registry.register(
-            Registries.ITEM,
-            Identifier.of(MOD_ID, "player_leash"),
-            new PlayerLeashItem(new Item.Settings()
-                .maxCount(1)
-                .component(DataComponentTypes.LORE, new LoreComponent(List.of(
-                    Text.literal(""),
-                    Text.literal("Right-click player to leash").formatted(Formatting.YELLOW),
-                    Text.literal("Pull them towards you").formatted(Formatting.GRAY),
-                    Text.literal(""),
-                    Text.literal("\"Come here, friend!\"").formatted(Formatting.DARK_PURPLE, Formatting.ITALIC)
-                )))
-                .useItemPrefixedTranslationKey()
-                .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "player_leash"))))
-        );
+      // Register Player Leash
+PLAYER_LEASH = Registry.register(
+    Registries.ITEM,
+    Identifier.of(MOD_ID, "player_leash"),
+    new PlayerLeashItem(new Item.Settings()
+        .maxCount(1)
+        .component(DataComponentTypes.LORE, new LoreComponent(List.of(
+            Text.literal("Forged to bind even the divine.").styled(s -> s.withColor(0x800080).withItalic(true))
+        )))
+        .useItemPrefixedTranslationKey()
+        .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "player_leash"))))
+);
 
         // Register Levitation Boots
         // Levitation Boots (Boots that give speed, step height, and no fall damage)
+// Register Levitation Boots
+// Levitation Boots (Boots that give speed, step height, and no fall damage)
 LEVITATION_BOOTS = Registry.register(
     Registries.ITEM,
     Identifier.of(MOD_ID, "levitation_boots"),
     new LevitationBootsItem(
         new Item.Settings()
             .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "levitation_boots")))
-            .armor(CustomArmorMaterials.LEVITATION_BOOTS, EquipmentType.BOOTS)  // ← ADD THIS LINE!
+            .armor(CustomArmorMaterials.LEVITATION_BOOTS, EquipmentType.BOOTS)
             .component(DataComponentTypes.UNBREAKABLE, Unit.INSTANCE)
+            .component(DataComponentTypes.LORE, new LoreComponent(List.of(
+                Text.literal("A gift born from divine whimsy and perhaps too much wine.").styled(s -> s.withColor(0x800080).withItalic(true)),
+                Text.literal("Elarion found it hilarious.").styled(s -> s.withColor(0x800080).withItalic(true))
+            )))
     )
 );
-
-        // Night Vision Crown (Helmet that grants night vision)
 NIGHT_VISION_CROWN = Registry.register(
     Registries.ITEM,
     Identifier.of(MOD_ID, "night_vision_crown"),
@@ -571,42 +677,38 @@ NIGHT_VISION_CROWN = Registry.register(
             .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "night_vision_crown")))
             .armor(CustomArmorMaterials.NIGHT_VISION_CROWN, EquipmentType.HELMET)
             .component(DataComponentTypes.UNBREAKABLE, Unit.INSTANCE)
+            .component(DataComponentTypes.LORE, new LoreComponent(List.of(
+                Text.literal("Its gaze pierces even the quietest shadows.").styled(s -> s.withColor(0x800080).withItalic(true))
+            )))
     )
 );
 
- INVISIBILITY_CLOAK = Registry.register(
-            Registries.ITEM,
-            Identifier.of(MOD_ID, "invisibility_cloak"),
-            new InvisibilityCloakItem(new Item.Settings()
-                .maxCount(1)
-                .component(DataComponentTypes.LORE, new LoreComponent(List.of(
-                    Text.literal(""),
-                    Text.literal("Right-click to summon").formatted(Formatting.YELLOW),
-                    Text.literal("lightning bolt").formatted(Formatting.GOLD),
-                    Text.literal(""),
-                    Text.literal("\"Thunder obeys your command.\"").formatted(Formatting.DARK_PURPLE, Formatting.ITALIC)
-                )))
-                .useItemPrefixedTranslationKey()
-                .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "invisibility_cloak"))))
-        );
-
+INVISIBILITY_CLOAK = Registry.register(
+    Registries.ITEM,
+    Identifier.of(MOD_ID, "invisibility_cloak"),
+    new InvisibilityCloakItem(new Item.Settings()
+        .maxCount(1)
+        .component(DataComponentTypes.LORE, new LoreComponent(List.of(
+            Text.literal("An ancient garment of forgotten origin.").styled(s -> s.withColor(0x800080).withItalic(true)),
+            Text.literal("The night embraces its wearer as one of its own.").styled(s -> s.withColor(0x800080).withItalic(true))
+        )))
+        .useItemPrefixedTranslationKey()
+        .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "invisibility_cloak"))))
+);
         // Register Keep Inventory Totem
         KEEP_INVENTORY_TOTEM = Registry.register(
-            Registries.ITEM,
-            Identifier.of(MOD_ID, "keep_inventory_totem"),
-            new KeepInventoryTotemItem(new Item.Settings()
-                .maxCount(1)
-                .maxDamage(5)
-                .component(DataComponentTypes.LORE, new LoreComponent(List.of(
-                    Text.literal(""),
-                    Text.literal("Keep inventory on death").formatted(Formatting.GOLD),
-                    Text.literal("5 uses").formatted(Formatting.GRAY),
-                    Text.literal(""),
-                    Text.literal("\"Death cannot claim what is yours.\"").formatted(Formatting.DARK_PURPLE, Formatting.ITALIC)
-                )))
-                .useItemPrefixedTranslationKey()
-                .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "keep_inventory_totem"))))
-        );
+    Registries.ITEM,
+    Identifier.of(MOD_ID, "keep_inventory_totem"),
+    new KeepInventoryTotemItem(new Item.Settings()
+        .maxCount(1)
+        .maxDamage(5)
+        .component(DataComponentTypes.LORE, new LoreComponent(List.of(
+            Text.literal("Payment for safe passage across the final threshold.").styled(s -> s.withColor(0x800080).withItalic(true)),
+            Text.literal("The totem endures... for a time.").styled(s -> s.withColor(0x800080).withItalic(true))
+        )))
+        .useItemPrefixedTranslationKey()
+        .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "keep_inventory_totem"))))
+);
         
         // Register Mega Torch Block and Item
 MEGA_TORCH_BLOCK = Registry.register(
@@ -622,59 +724,45 @@ MEGA_TORCH_BLOCK = Registry.register(
         .registryKey(RegistryKey.of(RegistryKeys.BLOCK, Identifier.of(MOD_ID, "mega_torch"))))
 );
 
-        MEGA_TORCH = Registry.register(
-            Registries.ITEM,
-            Identifier.of(MOD_ID, "mega_torch"),
-            new BlockItem(MEGA_TORCH_BLOCK, new Item.Settings()
-                .maxCount(8)
-                .component(DataComponentTypes.LORE, new LoreComponent(List.of(
-                    Text.literal(""),
-                    Text.literal("Prevents mob spawning").formatted(Formatting.RED),
-                    Text.literal("in 80 block radius").formatted(Formatting.GOLD),
-                    Text.literal("Lights up 10x10 chunks").formatted(Formatting.YELLOW),
-                    Text.literal(""),
-                    Text.literal("\"Let there be light!\"").formatted(Formatting.DARK_PURPLE, Formatting.ITALIC)
-                )))
-                .useItemPrefixedTranslationKey()
-                .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "mega_torch"))))
-        );
-
+       MEGA_TORCH = Registry.register(
+    Registries.ITEM,
+    Identifier.of(MOD_ID, "mega_torch"),
+    new BlockItem(MEGA_TORCH_BLOCK, new Item.Settings()
+        .maxCount(8)
+        .component(DataComponentTypes.LORE, new LoreComponent(List.of(
+            Text.literal("Some fires are meant to burn forever. This is one of them.").styled(s -> s.withColor(0x800080).withItalic(true)),
+            Text.literal("The world around you seems brighter...").styled(s -> s.withColor(0x800080).withItalic(true))
+        )))
+        .useItemPrefixedTranslationKey()
+        .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "mega_torch"))))
+);
         // Register Long Reach Axe
-        LONG_REACH_AXE = Registry.register(
-            Registries.ITEM,
-            Identifier.of(MOD_ID, "long_reach_axe"),
-            new LongReachAxeItem(new Item.Settings()
-                .maxDamage(3000)
-                .attributeModifiers(LongReachAxeItem.createAttributeModifiers())
-                .component(DataComponentTypes.LORE, new LoreComponent(List.of(
-                    Text.literal(""),
-                    Text.literal("Extended reach").formatted(Formatting.AQUA),
-                    Text.literal("Mine from far away").formatted(Formatting.GRAY),
-                    Text.literal(""),
-                    Text.literal("\"Reach beyond your grasp.\"").formatted(Formatting.DARK_PURPLE, Formatting.ITALIC)
-                )))
-                .useItemPrefixedTranslationKey()
-                .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "long_reach_axe"))))
-        );
+     LONG_REACH_AXE = Registry.register(
+    Registries.ITEM,
+    Identifier.of(MOD_ID, "long_reach_axe"),
+    new LongReachAxeItem(new Item.Settings()
+        .maxDamage(3000)
+        .attributeModifiers(LongReachAxeItem.createAttributeModifiers())
+        .component(DataComponentTypes.LORE, new LoreComponent(List.of(
+            Text.literal("From the depths came a tool to conquer the canopy.").styled(s -> s.withColor(0x800080).withItalic(true))
+        )))
+        .useItemPrefixedTranslationKey()
+        .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "long_reach_axe"))))
+);
 
         // Register Lightning Striker
         LIGHTNING_STRIKER = Registry.register(
-            Registries.ITEM,
-            Identifier.of(MOD_ID, "lightning_striker"),
-            new LightningStrikerItem(new Item.Settings()
-                .maxCount(1)
-                .component(DataComponentTypes.LORE, new LoreComponent(List.of(
-                    Text.literal(""),
-                    Text.literal("Right-click to summon").formatted(Formatting.YELLOW),
-                    Text.literal("lightning bolt").formatted(Formatting.GOLD),
-                    Text.literal(""),
-                    Text.literal("\"Thunder obeys your command.\"").formatted(Formatting.DARK_PURPLE, Formatting.ITALIC)
-                )))
-                .useItemPrefixedTranslationKey()
-                .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "lightning_striker"))))
-        );
-
-      RAIN_CURSE_HELMET = Registry.register(
+    Registries.ITEM,
+    Identifier.of(MOD_ID, "lightning_striker"),
+    new LightningStrikerItem(new Item.Settings()
+        .maxCount(1)
+        .component(DataComponentTypes.LORE, new LoreComponent(List.of(
+            Text.literal("It hungers for the nearest soul. Distance means nothing to divine wrath.").styled(s -> s.withColor(0x800080).withItalic(true))
+        )))
+        .useItemPrefixedTranslationKey()
+        .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "lightning_striker"))))
+);
+  RAIN_CURSE_HELMET = Registry.register(
     Registries.ITEM,
     Identifier.of(MOD_ID, "rain_curse_helmet"),
     new RainCurseHelmetItem(
@@ -682,42 +770,38 @@ MEGA_TORCH_BLOCK = Registry.register(
             .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "rain_curse_helmet")))
             .armor(CustomArmorMaterials.RAIN_CROWN, EquipmentType.HELMET)
             .component(DataComponentTypes.UNBREAKABLE, Unit.INSTANCE)
+            .component(DataComponentTypes.LORE, new LoreComponent(List.of(
+                Text.literal("Three gods shaped this crown, each with different intent.").styled(s -> s.withColor(0x800080).withItalic(true)),
+                Text.literal("One bound it. One blessed it. One kept it from destroying the world.").styled(s -> s.withColor(0x800080).withItalic(true))
+            )))
     )
 );
 
         // Register Creeper Repellent
-        CREEPER_REPELLENT = Registry.register(
-            Registries.ITEM,
-            Identifier.of(MOD_ID, "creeper_repellent"),
-            new CreeperRepellentItem(new Item.Settings()
-                .maxCount(1)
-                .component(DataComponentTypes.LORE, new LoreComponent(List.of(
-                    Text.literal(""),
-                    Text.literal("Creepers avoid you").formatted(Formatting.GREEN),
-                    Text.literal("Never explode near you").formatted(Formatting.GRAY),
-                    Text.literal(""),
-                    Text.literal("\"Sssssafe from explosions.\"").formatted(Formatting.DARK_PURPLE, Formatting.ITALIC)
-                )))
-                .useItemPrefixedTranslationKey()
-                .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "creeper_repellent"))))
-        );
+      CREEPER_REPELLENT = Registry.register(
+    Registries.ITEM,
+    Identifier.of(MOD_ID, "creeper_repellent"),
+    new CreeperRepellentItem(new Item.Settings()
+        .maxCount(1)
+        .component(DataComponentTypes.LORE, new LoreComponent(List.of(
+            Text.literal("Belief alone shouldn't be enough. And yet, here we are.").styled(s -> s.withColor(0x800080).withItalic(true))
+        )))
+        .useItemPrefixedTranslationKey()
+        .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "creeper_repellent"))))
+);
 
         // Register Player Size Changer
-        PLAYER_SIZE_CHANGER = Registry.register(
-            Registries.ITEM,
-            Identifier.of(MOD_ID, "player_size_changer"),
-            new PlayerSizeChangerItem(new Item.Settings()
-                .maxCount(1)
-                .component(DataComponentTypes.LORE, new LoreComponent(List.of(
-                    Text.literal(""),
-                    Text.literal("Right-click to toggle size").formatted(Formatting.LIGHT_PURPLE),
-                    Text.literal("Grow or shrink").formatted(Formatting.GRAY),
-                    Text.literal(""),
-                    Text.literal("\"Size is just a number.\"").formatted(Formatting.DARK_PURPLE, Formatting.ITALIC)
-                )))
-                .useItemPrefixedTranslationKey()
-                .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "player_size_changer"))))
-        );
+       PLAYER_SIZE_CHANGER = Registry.register(
+    Registries.ITEM,
+    Identifier.of(MOD_ID, "player_size_changer"),
+    new PlayerSizeChangerItem(new Item.Settings()
+        .maxCount(1)
+        .component(DataComponentTypes.LORE, new LoreComponent(List.of(
+            Text.literal("Created apart for good reason. Combined despite it.").styled(s -> s.withColor(0x800080).withItalic(true))
+        )))
+        .useItemPrefixedTranslationKey()
+        .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "player_size_changer"))))
+);
 
         // Register the leash tick handler
         ServerTickEvents.END_SERVER_TICK.register(server -> {

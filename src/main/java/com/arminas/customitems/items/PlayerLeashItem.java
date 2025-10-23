@@ -114,9 +114,16 @@ public class PlayerLeashItem extends Item {
             ServerPlayerEntity holder = player.getServer().getPlayerManager().getPlayer(leashData.holderUuid);
             
             if (holder == null || holder.isSpectator() || !holder.isAlive()) {
-                // Holder left or died, break leash (no item return, no cooldown)
+                // Holder left, died, or became spectator - break leash and return item
                 activeLeashes.remove(playerUuid);
                 player.sendMessage(Text.literal("§aYou have been unchained!"), true);
+                
+                // Return the item if holder is still online (died or became spectator)
+                if (holder != null && !holder.isAlive()) {
+                    ItemStack leashStack = new ItemStack(net.minecraft.registry.Registries.ITEM.get(
+                        net.minecraft.util.Identifier.of("customitems", "player_leash")));
+                    holder.giveItemStack(leashStack);
+                }
                 return;
             }
             
@@ -158,7 +165,8 @@ public class PlayerLeashItem extends Item {
     public static boolean isLeashed(UUID playerUuid) {
         return activeLeashes.containsKey(playerUuid);
     }
-     @Override
+    
+    @Override
     public boolean hasGlint(ItemStack stack) {
         return true; // Always show enchantment glint
     }

@@ -46,7 +46,7 @@ public abstract class AnvilImmovableMixin {
             
             // Add lore to show it has the enchantment
             result.set(DataComponentTypes.LORE, new net.minecraft.component.type.LoreComponent(
-                java.util.List.of(Text.literal("§5Immovable"))
+                java.util.List.of(Text.literal("§4IMMOVABLE"))
             ));
             
             handler.getSlot(2).setStack(result);
