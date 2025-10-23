@@ -22,7 +22,7 @@ public class InvisibilityCloakItem extends Item {
             EquippableComponent.builder(EquipmentSlot.CHEST)
                 .equipSound(SoundEvents.ITEM_ARMOR_EQUIP_LEATHER)
                 .build()
-        ));
+        ).maxCount(1)); // Add max count 1 so it's clear it's special
     }
 
     @Override
@@ -33,7 +33,7 @@ public class InvisibilityCloakItem extends Item {
                 boolean isNight = timeOfDay >= 13000 && timeOfDay <= 23000;
                 
                 if (isNight) {
-                    // Make player invisible AND remove mob aggro
+                    // Make player invisible (syncs to all clients automatically)
                     player.setInvisible(true);
                     
                     // Make mobs forget about player
@@ -55,8 +55,9 @@ public class InvisibilityCloakItem extends Item {
         }
         super.inventoryTick(stack, world, entity, slot);
     }
-     @Override
+    
+    @Override
     public boolean hasGlint(ItemStack stack) {
-        return true; // Always show enchantment glint
+        return true;
     }
 }

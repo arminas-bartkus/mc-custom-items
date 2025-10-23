@@ -13,7 +13,8 @@
     "MegaTorchSpawnPreventionMixin",
     "JukeboxBlockEntityMixin"
   ],
-  "client": [],
+  "client": [
+  ],
   "injectors": {
     "defaultRequire": 1
   }

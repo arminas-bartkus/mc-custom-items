@@ -579,9 +579,9 @@ BEDROCK_PICKAXE = Registry.register(
         .maxDamage(3000)
         .component(DataComponentTypes.ATTRIBUTE_MODIFIERS, ExcavatorItem.createAttributeModifiers())
         .component(DataComponentTypes.LORE, new LoreComponent(List.of(
+            Text.literal("'PickovelPickovelPickovelPickovelPickovelPickovel").styled(s -> s.withColor(0x800080).withItalic(true)),
             Text.literal("PickovelPickovelPickovelPickovelPickovelPickovel").styled(s -> s.withColor(0x800080).withItalic(true)),
-            Text.literal("PickovelPickovelPickovelPickovelPickovelPickovel").styled(s -> s.withColor(0x800080).withItalic(true)),
-            Text.literal("PickovelPickovelPickovelPickovelPickovelPickovel").styled(s -> s.withColor(0x800080).withItalic(true))
+            Text.literal("PickovelPickovelPickovelPickovelPickovelPickovel'").styled(s -> s.withColor(0x800080).withItalic(true))
         )))
         .useItemPrefixedTranslationKey()
         .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(MOD_ID, "excavator"))))
